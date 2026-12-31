@@ -6,8 +6,9 @@ import { Piece } from './Piece';
 const { high, land, names, finds } = map, pc = (v: number, of: number) => `${v / of * 100}%`;
 
 /** Real things with runes on them: a map that stays in sight, and a list that it follows. */
-export function Finds({ head }: { head: React.RefObject<HTMLHeadingElement | null> }) {
+export default function Finds({ head }: { head: React.RefObject<HTMLHeadingElement | null> }) {
   const [here, setHere] = useState(-1), list = useRef<HTMLOListElement>(null);
+  useEffect(() => { head.current?.focus({ preventScroll: true }); }, [head]);
   useEffect(() => {
     const items = [...list.current!.children];
     const watch = new IntersectionObserver((all) => { for (const e of all) if (e.isIntersecting) setHere(items.indexOf(e.target)); }, { rootMargin: matchMedia('(max-width: 760px)').matches ? '-55% 0px -44% 0px' : '-35% 0px -64% 0px' });

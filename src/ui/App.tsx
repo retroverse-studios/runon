@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { tip, type Film } from '../core/cast';
 import { draw } from '../core/dice';
 import { link, unlink, type Reading } from '../core/link';
@@ -12,8 +12,9 @@ import { Own } from './Own';
 import { All, One } from './Runes';
 import { Shelf } from './Shelf';
 import { Told } from './Told';
-import { Finds } from './Finds';
 
+/** The coast is a lot to send to somebody who may never look at the map. */
+const Finds = lazy(() => import('./Finds'));
 const CODE = 'https://github.com/retroverse-studios/runon', TITLE = document.title;
 /** What is written and not saved. The browser keeps it with this page of its history. */
 type Draft = { id: string | null; asked: string; note: string };
@@ -86,7 +87,7 @@ export function App() {
       </header>
       <main>
         {trouble && <p className="trouble" role="alert">{trouble}</p>}
-        {place === 'runes' ? <All head={top} /> : typeof place === 'number' ? <One key={place} n={place} head={top} /> : place === 'map' ? <Finds head={top} /> : place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(r) => show(r, null)} /> : open ? (
+        {place === 'runes' ? <All head={top} /> : typeof place === 'number' ? <One key={place} n={place} head={top} /> : place === 'map' ? <Suspense fallback={<p className="page">Unrolling the map.</p>}><Finds head={top} /></Suspense> : place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(r) => show(r, null)} /> : open ? (
             <Told key={open.code} head={top} {...open} question={question} again={again}>
               <Keep question={question} ask={(q) => { ask(q); typed(); }} note={note} write={(n) => { setNote(n); typed(); }} saved={kept !== null} changed={loose} said={said} leaving={leaving} save={save} leave={leave} />
             </Told>

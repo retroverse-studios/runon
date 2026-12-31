@@ -29,3 +29,4 @@
 - **What that turned up.** We had been telling people that Gyda's stick says to *come* home. It says to *go* home. It was wrong on the front page here and in the beginner's book, and is right in both now. One page had the golden horns 95 kilometres from where they were found, and the stone from Greenland in Copenhagen, which is where it is kept.
 - **Pins.** Most of the places are close together, so a program pushes the pins apart and draws a thread from each to its place.
 - **On paper** there is the blanket, the reading, your question and your note, and what each rune was called. A full bag first came out on two sheets. Two columns fixed it.
+- **A slow line.** While this was going up the connection was very slow, and the page was a dark screen until all of it had come. Its name and a line about it are there at once now, and the map is only sent to somebody who opens it. The test had been tapping at the empty page, so it waits as well.

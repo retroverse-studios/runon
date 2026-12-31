@@ -18,8 +18,8 @@ async function visit(name, w, h, few) {
   const mouse = (type, x, y) => send('Input.dispatchMouseEvent', { type, x, y, button: 'left', clickCount: 1 });
   const fits = async (what) => ok(await ev('document.documentElement.scrollWidth') <= w, `${name}: ${what} is not wider than the window`);
   await send('Runtime.enable'); await send('Page.enable'); await send('Network.enable'); await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 700 });
-  await send('Page.navigate', { url: site }); await nap(1500); await ev('document.querySelectorAll("img").forEach(i=>i.loading="eager")');
-  const all = '[...document.images].every(i=>i.complete&&i.naturalWidth)', from = Date.now(); while (!(await ev(all)) && Date.now() - from < 12000) await nap(200); console.log(`     ${name}: the pictures took ${((Date.now() - from) / 1000 + 1.5).toFixed(1)} s`); await shot('1front', true); await fits('the front');
+  await send('Page.navigate', { url: site }); for (let k = 0; k < 100 && !(await ev('!!document.querySelector(".go")')); k++) await nap(200); ok(await ev('!!document.querySelector(".go")'), `${name}: the page starts`); await nap(700); await ev('document.querySelectorAll("img").forEach(i=>i.loading="eager")');
+  const all = '[...document.images].every(i=>i.complete&&i.naturalWidth)', from = Date.now(); while (!(await ev(all)) && Date.now() - from < 12000) await nap(200); console.log(`     ${name}: the pictures took ${((Date.now() - from) / 1000 + .7).toFixed(1)} s`); await shot('1front', true); await fits('the front');
   ok(await ev(all), `${name}: every picture loads`);
   await ev(few ? '[...document.querySelectorAll("button")].find(b=>/only three/.test(b.textContent)).click()' : 'document.querySelectorAll(".bag input")[2].click(),document.querySelector(".go").click()'); await nap(500);
   const [x, y] = await ev('(()=>{const r=document.querySelector(".sack").getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]})()');
@@ -38,7 +38,7 @@ async function visit(name, w, h, few) {
   const goTo = async (h) => { await ev(`location.hash=${JSON.stringify(h)}`); await nap(700); };
   await goTo('#runes'); await fits('the page of runes'); ok(await ev('document.querySelectorAll(".row li b").length') === 69, `${name}: all 69 runes are there`); await shot('6runes', true);
   for (const h of ['#rune-saxon-ing', '#rune-younger-tyr', '#rune-elder-othala']) { await goTo(h); await fits(h); ok(await ev('document.querySelector("h1").textContent.toLowerCase()') === h.split('-')[2], `${name}: ${h} opens`); await shot('7' + h.split('-')[2], true); }
-  await goTo('#map'); await fits('the map'); await shot('10map', true);
+  await goTo('#map'); for (let k = 0; k < 60 && !(await ev('!!document.querySelector(".sheet")')); k++) await nap(200); await nap(300); await fits('the map'); await shot('10map', true);
   ok(await ev('document.querySelectorAll(".sheet button").length') === 17 && await ev('document.querySelectorAll(".things > li").length') === 17, `${name}: 17 pins and 17 things`);
   const apart = await ev('(()=>{const r=[...document.querySelectorAll(".sheet button")].map(b=>b.getBoundingClientRect());let m=1e9;r.forEach((a,i)=>r.slice(0,i).forEach(b=>{m=Math.min(m,Math.hypot(a.x-b.x,a.y-b.y)-a.width)}));return [m,Math.min(...r.map(b=>b.width))]})()');
   ok(apart[0] > -1 && apart[1] >= 24, `${name}: no pin is on top of another, or too small to tap (${apart.map((v) => v.toFixed(0))})`);
