@@ -1,10 +1,19 @@
 # RUNON
 
-Tip a bag of runes out on a cloth, and read the ones that land face up. It will be the big web version of [the Atari 2600 cartridge](https://github.com/retroverse-studios/runon-2600), one of [the Fortune Machines](https://fortune.retroverse.studio/).
+Tip a bag of runes out on a cloth, and read the ones that land face up. It is the big web version of [the Atari 2600 cartridge](https://github.com/retroverse-studios/runon-2600), one of [the Fortune Machines](https://fortune.retroverse.studio/).
 
-**Status, 2026-12-31:** a brief and three looks on trial. Nothing to play yet. [`BRIEF.md`](BRIEF.md) is the plan and [`JOURNAL.md`](JOURNAL.md) is the story so far.
+**Status, 2026-12-31:** a first build that can be played from start to finish. Choose one of three bags, shake it, and tip it out, or take only three. The reading can be kept in the browser with a note, or sent as a link. To come: stones of your own, all 69 to browse, a map, and printing. [`BRIEF.md`](BRIEF.md) is the plan and [`JOURNAL.md`](JOURNAL.md) is the story so far.
 
 It is for fun. There is no scientific evidence that stones in a bag can tell anybody anything, and nothing here predicts anything. Hate groups misuse some runes. This project does not, and the brief says what it does about it.
+
+## Building it
+
+    pnpm install
+    pnpm dev
+    pnpm test
+    pnpm build
+
+After a build, `node tests/look.mjs OUT` plays it in Chrome at four sizes and leaves pictures in the folder `OUT`. `python3 tools/words.py` makes `src/core/words.json` from the cartridge's words, in `../runon-2600`, and `words/pairs.txt`. `python3 tools/art.py` makes the pictures from the paintings, which are not in the repo.
 
 ## Who made this, and how
 

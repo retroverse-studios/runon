@@ -1,0 +1,77 @@
+# Two stones that lie together are read as one: the first is the thing, and the second says what sort. "A present" and
+# "that melts" make "A present that melts." So a thing is one thing, with no "that" in it, and a sort starts with "that" or "with".
+
+[ELDER]
+Fehu | A full purse | that costs money to keep
+Uruz | A great deal of push | that will not fit in the kitchen
+Thurisaz | A giant in the lane | that gets bigger if you poke it
+Ansuz | A message | that you have not listened to yet
+Raido | A long ride | with no hurry at the other end
+Kauna | A sore spot | that stings when you touch it
+Gebo | A present | with a string on it
+Wunjo | A good mood | that is allowed
+Hagalaz | A hard shower | that is over sooner than you think
+Naudiz | A shortage | that you could mend from the drawer
+Isaz | A standstill | that looks more solid than it is
+Jera | A good crop | that will be ready when it is ready
+Eihwaz | A tough old thing | that bends and does not break
+Pertho | A mystery | that nobody can explain
+Algiz | A pair of pricked ears | that has heard a noise
+Sowilo | A clear view | that everybody else can see too
+Tiwaz | A promise | that has a price
+Berkanan | A small green start | that is better left alone
+Ehwaz | A good partnership | that takes two to carry
+Mannaz | An ordinary person | with somebody you know in it
+Laguz | A stretch of water | that is deeper than it looks
+Ingwaz | A secret | that is not ready to show
+Othala | A family matter | that was handed down to you
+Dagaz | A fresh morning | that looks different by daylight
+
+[YOUNGER]
+Fe | Some money in the family | that cousins will want to talk about
+Ur | A wet afternoon | with drizzle on it
+Thurs | A loud voice | that is best not answered
+Oss | A way out to sea | that goes with the tide
+Reid | A fine ride | that is hard work for somebody else
+Kaun | A small ache | that wants leaving alone
+Hagall | A cold snap | that melts
+Naud | A tight corner | that leaves you one thing to do
+Is | A bridge of ice | that will hold if you go slowly
+Ar | A good year | with enough to go round
+Sol | A thaw | that warms everybody the same
+Tyr | A brave act | that cost somebody a hand
+Bjarkan | A green branch | with a clever trick behind it
+Madr | A good friend | that is better with company
+Logr | A waterfall | that looks best from further back
+Yr | An evergreen | that keeps its leaves on in winter
+
+[SAXON]
+Feoh | A bit of comfort | that is meant to be shared
+Ur | A proud beast | with its horns down
+Thorn | A thorn | with a sharp end
+Os | The right word | that wants saying out loud
+Rad | A bold plan | that was easier indoors
+Cen | A light left on | that shows up the corners
+Gyfu | A kindness | with nothing asked for it
+Wynn | A contented evening | that is good enough already
+Haegl | A pelting | that turns to water
+Nyd | A weight on the heart | that has something to teach you
+Is | A pretty floor of ice | that is lovely and slippery
+Ger | A harvest supper | with a place for everybody
+Eoh | A rough old tree | that is sound all the way through
+Peorth | A game | that nobody has told you the rules of
+Eolhx | A clump of sedge | that cuts if you grab it
+Sigel | A sight of land | with hope in it
+Tir | A steady star | that does not move
+Beorc | A shoot from the root | that needs no prize
+Eh | A restless horse | that would rather be outdoors
+Mann | A dear friend | with a let-down in it somewhere
+Lagu | A rough crossing | that will not answer the bridle
+Ing | A wave goodbye | that goes off with its wagon behind it
+Ethel | A home | with the kettle on
+Daeg | An everyday sort of day | that is the same for everybody
+Ac | An oak | that is useful in more places than one
+Aesc | A stubborn friend | that will not be pushed
+Yr | Your best thing | that you have been saving for best
+Ior | A happy muddle | that cannot decide what it is
+Ear | An ending | that can be put down now

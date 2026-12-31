@@ -1,6 +1,6 @@
 # RUNON: brief
 
-Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/runon-2600), as NUMERON, ASTRON, ARCANON, HEXON, ESPERON and BIORON have. Michael asked for it. Everything marked *proposed* is open.
+Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/runon-2600), as NUMERON, ASTRON, ARCANON, HEXON, ESPERON and BIORON have. Michael asked for it. Michael chose the look: under the tree, for the front page and the blanket both. Everything marked *proposed* is open.
 
 ## What it is, *proposed*
 
@@ -8,7 +8,7 @@ The cartridge draws three stones from a bag. This tips the whole bag out. The st
 
 - **The middle is you.** The stones nearest to it matter most.
 - **Two that touch are read together.** A horse on top of a gift is one thing and not two.
-- **Face down means not today.** You may not peek until the end.
+- **Face down means not today.** You can turn them over once the reading is there.
 - **The throw is fair.** Every stone is as likely to land one way up as the other, and nothing predicts anything.
 
 ## What it shows, *proposed*
@@ -34,10 +34,10 @@ The cartridge's rules hold here.
 
 ## Order, *proposed*
 
-1. The look. Three are on trial in `art/trials/looks.jpg`.
-2. The throw: how stones tumble, land and stop, and a test that it is fair.
-3. The reading, and the longer words for the middle, the pairs and the gaps.
-4. The front page, three stones, the cartridge's links, and saved readings.
+1. The look. Three were on trial in `art/trials/looks.jpg`, and Michael chose the tree. **Done.**
+2. The throw: how stones tumble, land and stop, and a test that it is fair. **Built,** 2026-12-31.
+3. The reading, and the longer words for the middle, the pairs and the gaps. **Built,** 2026-12-31.
+4. The front page, three stones, the cartridge's links, and saved readings. **Built,** 2026-12-31.
 5. All 69 and their verses.
 6. The map.
 
