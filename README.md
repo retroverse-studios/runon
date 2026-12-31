@@ -1,6 +1,9 @@
 # RUNON
 
-Tip a bag of runes out on a cloth, and read the ones that land face up. It is the big web version of [the Atari 2600 cartridge](https://github.com/retroverse-studios/runon-2600), one of [the Fortune Machines](https://fortune.retroverse.studio/).
+Tip a bag of runes out on a blanket, and read the ones that land face up.
+
+**[Tip out the bag](https://runon.retroverse.studio/)**
+ It is the big web version of [the Atari 2600 cartridge](https://github.com/retroverse-studios/runon-2600), one of [the Fortune Machines](https://fortune.retroverse.studio/).
 
 **Status, 2026-12-31:** a first build that can be played from start to finish. Choose one of three bags, shake it, and tip it out, or take only three. The reading can be kept in the browser with a note, or sent as a link. To come: stones of your own, all 69 to browse, a map, and printing. [`BRIEF.md`](BRIEF.md) is the plan and [`JOURNAL.md`](JOURNAL.md) is the story so far.
 

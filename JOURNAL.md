@@ -11,3 +11,5 @@
 - **The throw** is worked out as it falls: the stones leave the bag, bounce, and push each other aside. Which way up each one lands is a separate toss. The tumbling is drawn to end on that side.
 - **The reading** takes the three nearest the middle in the cartridge's three places. Then it reads the two that lie closest to each other as one thing, waves to the furthest, and asks about the biggest empty place.
 - **What went wrong.** Names were hidden behind other stones, so they lie over all of them now. The stones gathered at the bottom until the pour was made gentler. In a shared link, two stones at the same distance could change places, because of rounding, and a test caught it. Soft shadows on 29 moving stones were slow to draw, and they are painted now.
+
+**Live, 2026-12-31.** Michael said yes, and it went up at [runon.retroverse.studio](https://runon.retroverse.studio/) the same day.
