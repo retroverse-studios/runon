@@ -40,7 +40,8 @@ export function Front({ question, ask, begin, shelf }: { question: string; ask: 
       {shelf}
       <section className="letters">
         <div><h2>They were letters</h2>
-          <p>People wrote with runes for more than a thousand years, all over the north of Europe. They put their names on combs, and sent each other notes on sticks. One from Bergen in Norway tells somebody to come home.</p>
+          <p>People wrote with runes for more than a thousand years, all over the north of Europe. They put their names on combs, and sent each other notes on sticks. One from Bergen in Norway tells somebody to go home.</p>
+          <p><a href="#map">A map of 17 real ones</a>, from Greenland to the Black Sea, and where they are now.</p>
           <p>Throwing them on a blanket to see what comes up is mostly modern. The tree, and the squirrel that carries messages up and down it, are from Norse poems written down in the 1200s.</p></div>
         <div><h2>And what they are not</h2>
           <p>Hate groups have taken up some of them as badges. RUNON does not use them that way. Here a rune always has its name and its place in its row beside it, and there is only one of each in a bag.</p></div>

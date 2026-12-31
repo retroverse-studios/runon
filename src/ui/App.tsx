@@ -12,15 +12,16 @@ import { Own } from './Own';
 import { All, One } from './Runes';
 import { Shelf } from './Shelf';
 import { Told } from './Told';
+import { Finds } from './Finds';
 
 const CODE = 'https://github.com/retroverse-studios/runon', TITLE = document.title;
 /** What is written and not saved. The browser keeps it with this page of its history. */
 type Draft = { id: string | null; asked: string; note: string };
 /** A reading on the blanket. Its code is made once, because a link is scrambled afresh each time. */
 type Open = { reading: Reading; code: string; film: Film | null };
-/** A page that is not a reading: a rune's number, or one of the two others. */
-type Place = 'runes' | 'own' | number | null;
-const placeFor = (t: string): Place => { if (t === 'runes' || t === 'own') return t; const n = t.startsWith('rune-') ? bySlug(t.slice(5)) : -1; return n < 0 ? null : n; };
+/** A page that is not a reading: a rune's number, or one of the others. */
+type Place = 'runes' | 'own' | 'map' | number | null;
+const placeFor = (t: string): Place => { if (t === 'runes' || t === 'own' || t === 'map') return t; const n = t.startsWith('rune-') ? bySlug(t.slice(5)) : -1; return n < 0 ? null : n; };
 /** A browser may refuse to say what it has stored. */
 const stored = (): Saved[] => { try { return shelf(localStorage); } catch { return []; } };
 
@@ -51,7 +52,7 @@ export function App() {
   }, [open, kept, question, note]);
   const film = open?.film;
   useEffect(() => { if (!film) { if (way || open || place !== null) top.current?.focus({ preventScroll: true }); scrollTo({ top: 0, behavior: 'instant' }); } }, [way, open?.code, place]);
-  useEffect(() => { document.title = typeof place === 'number' ? `${rune(place).name}: RUNON` : place ? `${place === 'own' ? 'Your own stones' : 'The 69 runes'}: RUNON` : open ? `${title(open.reading)}: RUNON` : TITLE; }, [open, place]);
+  useEffect(() => { document.title = typeof place === 'number' ? `${rune(place).name}: RUNON` : place ? `${{ own: 'Your own stones', runes: 'The 69 runes', map: 'Where they were found' }[place]}: RUNON` : open ? `${title(open.reading)}: RUNON` : TITLE; }, [open, place]);
 
   const show = (reading: Reading, film: Film | null) => {
     const code = link(reading);
@@ -79,12 +80,13 @@ export function App() {
       <header className="bar">
         <button className="brand" onClick={again}>RUNON</button>
         {!way && !open && place === null && list.length > 0 && <button className="plain" onClick={() => document.getElementById('readings')?.scrollIntoView()}>Your readings ({list.length})</button>}
-        <a href="#runes" aria-current={place === 'runes' ? 'page' : undefined}>The 69 runes</a>
-        <a href="https://runon-2600.retroverse.studio/">The Atari version</a>
+        <a href="#runes" aria-current={place === 'runes' ? 'page' : undefined}>Runes</a>
+        <a href="#map" aria-current={place === 'map' ? 'page' : undefined}>Map</a>
+        <a href="https://runon-2600.retroverse.studio/">Atari version</a>
       </header>
       <main>
         {trouble && <p className="trouble" role="alert">{trouble}</p>}
-        {place === 'runes' ? <All head={top} /> : typeof place === 'number' ? <One key={place} n={place} head={top} /> : place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(r) => show(r, null)} /> : open ? (
+        {place === 'runes' ? <All head={top} /> : typeof place === 'number' ? <One key={place} n={place} head={top} /> : place === 'map' ? <Finds head={top} /> : place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(r) => show(r, null)} /> : open ? (
             <Told key={open.code} head={top} {...open} question={question} again={again}>
               <Keep question={question} ask={(q) => { ask(q); typed(); }} note={note} write={(n) => { setNote(n); typed(); }} saved={kept !== null} changed={loose} said={said} leaving={leaving} save={save} leave={leave} />
             </Told>

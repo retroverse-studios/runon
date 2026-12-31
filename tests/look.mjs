@@ -14,6 +14,7 @@ async function visit(name, w, h, few) {
   let id = 0; const wait = new Map(), errs = []; ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id) wait.get(m.id)?.(m); if (m.method === 'Runtime.exceptionThrown') errs.push(m.params.exceptionDetails.exception?.description ?? m.params.exceptionDetails.text); if (m.method === 'Network.responseReceived' && m.params.response.status >= 400) errs.push(m.params.response.status + ' ' + m.params.response.url); };
   const send = (method, params = {}) => new Promise((r, no) => { setTimeout(() => no(new Error(`${name}: no answer to ${method} in 15 seconds`)), 15000).unref(); wait.set(++id, r); ws.send(JSON.stringify({ id, method, params })); }), ev = async (x) => { const r = await send('Runtime.evaluate', { expression: x, returnByValue: true, awaitPromise: true }); return r.result.exceptionDetails ? 'ERR ' + r.result.exceptionDetails.exception?.description : r.result.result?.value; };
   const shot = async (n, full) => fs.writeFileSync(`${out}/${name}-${n}.png`, Buffer.from((await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: !!full, ...(full ? { clip: { x: 0, y: 0, width: w, height: await ev('document.documentElement.scrollHeight'), scale: 1 } } : {}) })).result.data, 'base64'));
+  const paper = async (what) => { const pdf = Buffer.from((await send('Page.printToPDF', { preferCSSPageSize: true })).result.data, 'base64'); fs.writeFileSync(`${out}/${name}-paper-${what}.pdf`, pdf); ok((pdf.toString('latin1').match(/\/Type\s*\/Page\b/g) ?? []).length === 1, `${name}: the reading (${what}) prints on one sheet`); };
   const mouse = (type, x, y) => send('Input.dispatchMouseEvent', { type, x, y, button: 'left', clickCount: 1 });
   const fits = async (what) => ok(await ev('document.documentElement.scrollWidth') <= w, `${name}: ${what} is not wider than the window`);
   await send('Runtime.enable'); await send('Page.enable'); await send('Network.enable'); await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 700 });
@@ -29,6 +30,7 @@ async function visit(name, w, h, few) {
   const lost = await ev('(()=>{const s=document.querySelector(".scene").getBoundingClientRect();return [...document.querySelectorAll(".scene li .body,.scene .tag")].filter(e=>{const r=e.getBoundingClientRect();return r.left<s.left||r.right>s.right||r.top<s.top||r.bottom>s.bottom}).length})()'); ok(lost === 0, `${name}: no stone or name is off the picture (${lost})`);
   const hit = await ev('(()=>{const b=[...document.querySelectorAll(".scene li[data-up] button")];return b.filter(e=>{const r=e.getBoundingClientRect(),t=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return r.y>0&&r.bottom<innerHeight&&!(t&&e.contains(t))}).length})()'); ok(hit === 0, `${name}: every rune can be tapped (${hit} cannot)`);
   await ev('document.querySelectorAll(".scene li[data-up] button")[1].click(); [...document.querySelectorAll(".told button")].find(b=>/Turn them over/.test(b.textContent))?.click()'); await nap(500); await shot('5chosen');
+  await ev('document.querySelector(".keep textarea").focus({preventScroll:true})'); await send('Input.insertText', { text: 'It made me think about the van, and about ringing my sister. I rang her. She laughed, and said that the van was never the point, and we talked for an hour.' }); await nap(500); await paper('thrown');
   ok(await ev('/ of (24|16|29): /.test(document.querySelector(".look .about h3")?.textContent)'), `${name}: tapping a stone tells its name and place`);
   const link = await ev('location.href'), said = await ev('document.querySelector(".parts").innerText'); await send('Page.navigate', { url: 'about:blank' }); await send('Page.navigate', { url: link }); await nap(1200);
   ok(await ev('document.querySelector(".parts").innerText') === said, `${name}: the link brings the same reading back`); 
@@ -36,6 +38,11 @@ async function visit(name, w, h, few) {
   const goTo = async (h) => { await ev(`location.hash=${JSON.stringify(h)}`); await nap(700); };
   await goTo('#runes'); await fits('the page of runes'); ok(await ev('document.querySelectorAll(".row li b").length') === 69, `${name}: all 69 runes are there`); await shot('6runes', true);
   for (const h of ['#rune-saxon-ing', '#rune-younger-tyr', '#rune-elder-othala']) { await goTo(h); await fits(h); ok(await ev('document.querySelector("h1").textContent.toLowerCase()') === h.split('-')[2], `${name}: ${h} opens`); await shot('7' + h.split('-')[2], true); }
+  await goTo('#map'); await fits('the map'); await shot('10map', true);
+  ok(await ev('document.querySelectorAll(".sheet button").length') === 17 && await ev('document.querySelectorAll(".things > li").length') === 17, `${name}: 17 pins and 17 things`);
+  const apart = await ev('(()=>{const r=[...document.querySelectorAll(".sheet button")].map(b=>b.getBoundingClientRect());let m=1e9;r.forEach((a,i)=>r.slice(0,i).forEach(b=>{m=Math.min(m,Math.hypot(a.x-b.x,a.y-b.y)-a.width)}));return [m,Math.min(...r.map(b=>b.width))]})()');
+  ok(apart[0] > -1 && apart[1] >= 24, `${name}: no pin is on top of another, or too small to tap (${apart.map((v) => v.toFixed(0))})`);
+  for (const k of [10, 16, 0]) { await ev(`document.querySelectorAll(".sheet button")[${k}].click()`); await nap(300); for (let was = -1, y = 0; y !== was; ) { was = await ev('scrollY'); await nap(250); y = await ev('scrollY'); } ok(await ev('(()=>{const b=document.querySelector(".sheet button[aria-current]");return b&&+b.textContent-1})()') === k, `${name}: pin ${k + 1} goes to its thing, and is lit`); ok(await ev(`(()=>{const h=document.querySelectorAll('.things h2')[${k}].getBoundingClientRect(),c=document.querySelector('.chart'),m=getComputedStyle(c).position==='sticky'&&innerWidth<760?c.getBoundingClientRect().bottom:0;return h.top>=m-1&&h.bottom<innerHeight})()`), `${name}: and the name of thing ${k + 1} is in sight`); if (k === 10) await shot('11pin'); }
   await goTo('#own'); await fits('your own stones'); await ev('document.querySelectorAll(".how-many input")[' + (few ? 1 : 0) + '].click()'); await nap(200);
   for (const k of [7, 2, 19]) await ev(`document.querySelectorAll(".tray button")[${k}].click()`); await nap(200);
   if (!few) {
@@ -46,6 +53,7 @@ async function visit(name, w, h, few) {
   }
   await shot('8own', true); await ev('document.querySelector(".own .go").click()'); await nap(900);
   ok(await ev('document.querySelector(".told h1").textContent') === (few ? 'Your three stones' : '3 landed face up') && await ev('document.querySelectorAll(".parts li").length') === 3, `${name}: my own stones are read`); await shot('9ownread', true);
+  await paper('own');
   await ev('history.back()'); await nap(700); ok(await ev('document.querySelector("h1").textContent') === 'Your own stones', `${name}: back goes back`);
   ok(!errs.length, `${name}: no errors ${errs.join('; ')}`); ws.close();
 }

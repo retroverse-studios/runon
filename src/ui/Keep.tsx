@@ -10,6 +10,7 @@ export function Keep({ question, ask, note, write, saved, changed, said, leaving
   useEffect(() => { if (leaving) { warn.current?.focus({ preventScroll: true }); warn.current?.scrollIntoView({ block: 'center' }); } }, [leaving]);
   return (
     <form className="keep" onSubmit={(e) => { e.preventDefault(); save(); }}>
+      {note.trim() && <p className="paper">{note}</p>}
       <h2>{saved ? 'You kept this reading' : 'Keep this reading'}</h2>
       <label>What you asked
         <input value={question} maxLength={ASKED} autoComplete="off" onChange={(e) => ask(e.target.value)} />

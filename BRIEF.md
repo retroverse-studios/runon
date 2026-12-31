@@ -17,7 +17,7 @@ The cartridge draws three stones from a bag. This tips the whole bag out. The st
 2. **Three stones** as well, one at a time, as on the cartridge. Its readings open here, from the same link.
 3. **Your own stones.** Tip out a real bag, and say what landed where.
 4. **All 69 to browse,** with the old verses in their own languages, and what they say in our own words. The brief first said Bruce Dickins' English of 1915. He died in 1978, so that is still in copyright in most countries.
-5. **Real ones.** A map of things people wrote with these letters: a comb, a walrus skull, a stick that says *come home*. Each with where it was found and where you can see it.
+5. **Real ones.** A map of things people wrote with these letters: a comb, a walrus skull, a stick that says *go home*. Each with where it was found and where you can see it.
 6. **Saved readings,** with the question and a note, kept in the browser and nowhere else. No account and no server.
 7. **A reading to print.** The beginner's book is on the cartridge's page, and the front page links to it.
 
@@ -39,9 +39,9 @@ The cartridge's rules hold here.
 3. The reading, and the longer words for the middle, the pairs and the gaps. **Built,** 2026-12-31.
 4. The front page, three stones, the cartridge's links, and saved readings. **Built,** 2026-12-31.
 5. All 69 and their verses, and stones of your own. **Built,** 2026-12-31.
-6. The map.
+6. The map, and printing. **Built,** 2026-12-31.
 
 ## To check before it goes on a page
 
-- That Dickins' translation of 1915 is out of copyright wherever the page is read, and a clean copy of its text.
-- Where each thing on the map is now, from the museum that has it.
+- The deer's ankle bone, the knife from the Thames and the name in Hagia Sophia rest on Wikipedia alone. A page from the museum, or from somebody who studies them, would be better.
+- Whether the museums still show what the map says they show. The pages were read on 2026-12-31.

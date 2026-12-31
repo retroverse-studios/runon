@@ -21,3 +21,11 @@
 - **The same letter in the other rows** is linked from each page, for the 24 where the rows match.
 - **Your own stones.** Pick the ones that landed face up, and drag each to where it lies. The rest are left out of the picture, because nobody needs to say where a face-down stone fell. The link keeps that difference.
 - **What went wrong.** On a phone the blanket was going to stay at the top while the stones were picked, and it left no room to pick them. It comes after them now.
+
+**The map, and printing, 2026-12-31.** Michael said to do the map next, and then printing.
+
+- **What is on it.** 17 things, from a stone in a Norwegian grave to three cairns at the top of Greenland. They are in order of age. The map stays in sight as you read, and lights the one you are at.
+- **How it was checked.** Every fact was read on a page that is linked beside it, a museum's or a list of inscriptions where there was one. Three rest on Wikipedia alone.
+- **What that turned up.** We had been telling people that Gyda's stick says to *come* home. It says to *go* home. It was wrong on the front page here and in the beginner's book, and is right in both now. One page had the golden horns 95 kilometres from where they were found, and the stone from Greenland in Copenhagen, which is where it is kept.
+- **Pins.** Most of the places are close together, so a program pushes the pins apart and draws a thread from each to its place.
+- **On paper** there is the blanket, the reading, your question and your note, and what each rune was called. A full bag first came out on two sheets. Two columns fixed it.

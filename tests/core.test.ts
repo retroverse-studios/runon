@@ -1,3 +1,4 @@
+import map from '../src/core/map.json';
 import { describe, expect, it } from 'vitest';
 import { inside, lean, near, own, TALL, tip, WIDE, type Cast } from '../src/core/cast';
 import { draw } from '../src/core/dice';
@@ -20,6 +21,11 @@ describe('the runes', () => {
   it('each have an address of their own', () => { expect(new Set(RUNES.map((_, n) => slug(n))).size).toBe(69); RUNES.forEach((_, n) => expect(bySlug(slug(n))).toBe(n)); expect(bySlug('elder-nope')).toBe(-1); });
   it('are matched with the same letter in the other rows', () => { expect(kinned).toHaveLength(24); kinned.forEach((k, i) => { expect(k[0]).toBe(i); expect(k).toHaveLength(3); }); const all = kinned.flat().filter((k) => k >= 0); expect(new Set(all).size).toBe(all.length); expect(kinned.filter((k) => k[1] === -1)).toHaveLength(9); expect(kin(0).map((n) => rune(n).name)).toEqual(['Fe', 'Feoh']); });
   it('have a verse in English, two in the north, and none in the oldest row', () => { expect(BAGS.map((b) => RUNES.slice(b.first, b.first + b.count).every((r, _, l) => r.verses.length === l[0]!.verses.length) && RUNES[b.first]!.verses.map((v) => v.tongue))).toEqual([[], ['Norwegian', 'Icelandic'], ['Old English']]); expect(RUNES.flatMap((r) => r.verses).every((v) => v.lines.length > 1 && v.lines.every((l) => /^[\p{L}\s[\].,;:-]+$/u.test(l)))).toBe(true); });
+});
+
+describe('the map', () => {
+  it('has 17 things, each with a pin on the map and somewhere to read more', () => { expect(map.finds).toHaveLength(17); for (const f of map.finds) { for (const [x, y] of [f.at, f.pin]) { expect(x).toBeGreaterThan(0); expect(x).toBeLessThan(1000); expect(y).toBeGreaterThan(0); expect(y).toBeLessThan(map.high); } expect(f.more.every((m) => m.name && /^https:\/\/\S+$/.test(m.href))).toBe(true); for (const t of [f.when, f.name, f.where, f.says, f.tell, f.now]) expect(t.length).toBeGreaterThan(2); } });
+  it('spells with runes that have a page, and that match the word', () => { const word = (id: string) => map.finds.find((f) => f.id === id)!.spelt.map((s) => { expect(bySlug(s)).toBeGreaterThanOrEqual(0); return rune(bySlug(s)).letter; }).join(''); expect(word('vimose')).toBe('harja'); expect(word('hole')).toBe('idiberug'); expect(map.finds.filter((f) => f.spelt.length).flatMap((f) => f.spelt).some((s) => rune(bySlug(s)).misused)).toBe(false); });
 });
 
 describe('somebody’s own stones', () => {

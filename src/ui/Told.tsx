@@ -50,8 +50,9 @@ export function Told({ head, reading, film, question, again, children }: {
         {told.down.length > 0 && <p>{told.down.length === 1 ? 'One' : told.down.length} landed face down. {told.down.length === 1 ? 'It is' : 'They are'} not for today. {told.seen > 0 && <button className="plain" aria-pressed={peek} onClick={() => setPeek(!peek)}>{peek ? 'Turn them back' : 'Turn them over anyway'}</button>}</p>}
         <p className="small">Say the lines one after another, as if they were about your question, and change any word that is wrong. The {made === 'stone' ? 'stones do' : made + ' does'} not mind.</p>
         {children}
-        <p className="after"><button className="plain" onClick={copy}>Copy a link to this</button> <button className="plain" onClick={again}>Ask something else</button> <span role="status">{copied}</span></p>
-        <p className="small">Private, unless you share it. The link holds your stones, in a part that a browser does not send to any server. Your question and your note are not in it.</p>
+        <p className="after"><button className="plain" onClick={copy}>Copy a link to this</button> <button className="plain" onClick={() => print()}>Print it</button> <button className="plain" onClick={again}>Ask something else</button> <span role="status">{copied}</span></p>
+        <ul className="paper">{[...new Set(told.parts.flatMap((p) => p.at))].map((n) => { const r = rune(n); return <li key={n}><b>{r.name}.</b> {r.old} {r.now}</li>; })}</ul>
+        <p className="small after">Private, unless you share it. The link holds your stones, in a part that a browser does not send to any server. Your question and your note are not in it.</p>
       </div>
     </article>
   );

@@ -1,0 +1,178 @@
+# Real things that people wrote on with runes, oldest first. tools/map.py puts them on the map.
+# at: latitude and longitude of where it was found, or where it stands. now: where it is, as the pages in "more" say it. Every fact here was read on those pages on 2026-12-31.
+# spelt: runes that have a page here, for the ones where the letters are clear.
+
+id: hole
+at: 60.05, 10.29
+when: Some time from 50 BC to AD 275
+name: A stone in a grave
+where: Hole, Norway
+says: idiberug
+tell: It was found in 2021. It may be the oldest runestone there is. The word may be for a woman called Idibera, and nobody is sure. Somebody also cut the first three letters of the row on it, f, u and th.
+now: The Museum of Cultural History in Oslo has it. It was on show there for a few weeks in 2023, so ask before you go.
+more: The museum in Oslo = https://khm.uio.no/english/news/found-the-world-s-oldest-rune-stone.html; Wikipedia = https://en.wikipedia.org/wiki/Hole_Runestone
+spelt: elder-isaz elder-dagaz elder-isaz elder-berkanan elder-ehwaz elder-raido elder-uruz elder-gebo
+
+id: vimose
+at: 55.399, 10.392
+when: About 160
+name: A comb
+where: Vimose, a bog on the island of Funen in Denmark
+says: harja
+tell: Five letters, on a comb that was put in a bog. It may be the name of a man, or a word for a warrior. It may just say comb.
+now: The National Museum of Denmark in Copenhagen has it.
+more: The Rundata list = https://rundata.info/inscription/dr-207/; Wikipedia = https://en.wikipedia.org/wiki/Vimose_inscriptions
+spelt: elder-hagalaz elder-ansuz elder-raido elder-jera elder-ansuz
+
+id: gallehus
+at: 54.958, 8.814
+when: About 400
+name: Two golden horns
+where: Gallehus, in the south of Denmark
+says: I, Hlewagast, son of Holt, made the horn
+tell: A girl found one in 1639. A farmer found the other in 1734, a few steps away. It had the maker’s name round the rim. In 1802 a goldsmith stole them both and melted them down. We only have the letters because somebody had made a drawing.
+now: Gone. The National Museum of Denmark shows copies.
+more: The National Museum of Denmark = https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-late-iron-age/the-golden-horns; Wikipedia = https://en.wikipedia.org/wiki/Golden_Horns_of_Gallehus
+
+id: kylver
+at: 57.285, 18.44
+when: About 400
+name: The whole row, on a grave
+where: Kylver, on the island of Gotland in Sweden
+says: All 24 letters of the Elder Futhark, in order
+tell: It was a lid for a grave, and the letters were on the side that faced down. So they were not for us. It was found in 1903.
+now: The Swedish History Museum in Stockholm has it, and shows it.
+more: The World-Tree Project = https://www.worldtreeproject.org/document/1321; Wikipedia = https://en.wikipedia.org/wiki/Kylver_Stone
+
+id: caistor
+at: 52.587, 1.299
+when: 425 to 475
+name: The ankle bone of a deer
+where: Caistor St Edmund, near Norwich in England
+says: raihan
+tell: The word is roe deer, and that is what it is: the ankle bone of one. Somebody labelled it. It was in a pot in a graveyard, and it may have been a piece for a game.
+now: Norwich Castle Museum has it.
+more: Wikipedia = https://en.wikipedia.org/wiki/Caistor-by-Norwich_astragalus
+spelt: elder-raido elder-ansuz elder-eihwaz elder-hagalaz elder-ansuz elder-naudiz
+
+id: vadstena
+at: 58.45, 14.9
+when: About 500
+name: A gold pendant
+where: Vadstena, Sweden
+says: tuwatuwa, and then the whole row
+tell: It has the row in three groups of eight, in the order that we use. What tuwatuwa means, nobody knows. A goldsmith nearly melted this one too, in 1774, and a clergyman stopped him.
+now: Nobody knows. It was stolen from the museum in Stockholm in 1938.
+more: The Rundata list = https://rundata.info/inscription/og-178/; Wikipedia = https://en.wikipedia.org/wiki/Vadstena_bracteate
+
+id: ruthwell
+at: 55.0, -3.408
+when: The early 700s
+name: A cross that speaks
+where: Ruthwell, Scotland
+says: Some lines of a poem, told by the cross
+tell: It is about five metres tall, and the cross tells you what it was like to be the cross. It was thrown down in about 1642, and bits of it were used as seats. A minister put it together again in 1823, and had to make a new top.
+now: In the church at Ruthwell, which is open all year.
+more: Historic Environment Scotland = https://www.historicenvironment.scot/visit/all/ruthwell-cross/history-and-stories/
+
+id: casket
+at: 45.392, 3.373
+when: The early 700s
+name: A box made of whale
+where: Auzon, France. It was made in the north of England
+says: A riddle about a whale on a beach
+tell: A whale swam on to the shore, and somebody made a box out of it, and wrote the whale’s story round the front. A family in Auzon had the box in the early 1800s. It had come apart by then, and one end went its own way.
+now: The British Museum in London has it on show. One end is in the Bargello museum in Florence.
+more: The British Museum’s page at Google Arts = https://artsandculture.google.com/asset/the-franks-casket/qgGG57GxhdpqBw; Columbia University = https://projects.mcah.columbia.edu/treasuresofheaven/relics/The-Franks-Casket.php
+
+id: rok
+at: 58.295, 14.776
+when: The early 800s
+name: The stone that goes on and on
+where: Rök, Sweden
+says: In memory of Vamod stand these runes
+tell: It has about 760 runes, some of them in code. A father called Varin had it made for his dead son. People can read nearly every letter, and they still argue about what it all means.
+now: Beside the church at Rök, under a roof of its own.
+more: The Rundata list = https://rundata.info/inscription/og-136/; Wikipedia = https://en.wikipedia.org/wiki/R%C3%B6k_runestone
+
+id: thames
+at: 51.484, -0.144
+when: The 800s or the 900s
+name: A big knife from the Thames
+where: Battersea, London
+says: The Anglo-Saxon row, and the name Beagnoth
+tell: A labourer found it in the river in 1857. It has 28 letters in a row, some of them in the wrong order, and one of them so small that it looks like an afterthought. Beagnoth made it, or owned it.
+now: The British Museum has it on show, in Room 41.
+more: Wikipedia = https://en.wikipedia.org/wiki/Seax_of_Beagnoth
+spelt: saxon-beorc saxon-ear saxon-gyfu saxon-nyd saxon-os saxon-thorn
+
+id: jelling
+at: 55.754, 9.415
+when: About 965
+name: A king’s two stones
+where: Jelling, Denmark
+says: King Harald had this made in memory of his father Gorm and his mother Thyra
+tell: King Gorm put up the small one for his wife Thyra. Their son Harald put up the big one for the two of them, and then used the rest of it to say what he had done himself. He was called Harald Bluetooth, and the thing in your phone is named after him.
+now: Outside the church at Jelling, in glass cases.
+more: The National Museum of Denmark = https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone; Wikipedia = https://en.wikipedia.org/wiki/Jelling_stones
+
+id: sophia
+at: 41.008, 28.98
+when: The 800s to the 1000s
+name: A name on a marble rail
+where: Hagia Sophia, Istanbul
+says: Halfdan
+tell: It is so worn that only the end of the name is left. The emperor had a guard of men from the north, and it may have been one of them, a long way from home, in a long service. Somebody else cut a name nearby.
+now: Still there, upstairs in the south gallery.
+more: Wikipedia = https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia
+
+id: berezan
+at: 46.6, 31.41
+when: About 1000
+name: A stone for a friend
+where: Berezan, an island in the Black Sea off Ukraine
+says: Grani made this vault in memory of Karl, his partner
+tell: They were probably from Gotland, and this was on the way to Constantinople. The word for partner is the one that turned into the English word fellow. It was found in 1905.
+now: The archaeological museum in Odesa has it.
+more: Gelmir = https://gelmir.com/compendium_item/runestone-ua-fv191447/; Wikipedia = https://en.wikipedia.org/wiki/Berezan%27_Runestone
+spelt: younger-kaun younger-reid younger-ar younger-naud younger-is
+
+id: lion
+at: 37.943, 23.647
+when: The 1000s
+name: A lion with tattoos
+where: Piraeus, the harbour of Athens. It is in Venice now
+says: Swedes did this
+tell: It is marble, about three metres high, and it was already more than a thousand years old. They came back and did it more than once. In the 1680s a Venetian took the whole lion home. The letters are so worn that every reading of them is partly a guess.
+now: Outside the gate of the old navy yard in Venice, the Arsenal. The Swedish History Museum in Stockholm has a copy.
+more: The Swedish History Museum = https://historiska.se/en/explore-history/history-hub/the-piraeus-lion-with-viking-tattoos/; Science Norway = https://sciencenorway.no/archaeology-history-runes/vikings-tagged-the-great-lion-in-venice-with-runes/2157444
+
+id: maeshowe
+at: 58.997, -3.188
+when: The 1100s
+name: Writing on a tomb
+where: Maeshowe, in Orkney
+says: Ingigerth is the most beautiful of women
+tell: It was nearly four thousand years old when some Norse people got in through the roof. They left about thirty bits of writing. Another one says that it was done by the best rune carver west of the ocean.
+now: On the walls. You can go in with a guide, and have to book.
+more: Historic Environment Scotland = https://www.historicenvironment.scot/visit-a-place/places/maeshowe-chambered-cairn/; Wikipedia = https://en.wikipedia.org/wiki/Maeshowe
+
+id: bergen
+at: 60.397, 5.323
+when: The Middle Ages
+name: A stick, and a walrus
+where: Bryggen, the old waterfront at Bergen in Norway
+says: Gyda says that you should go home
+tell: There are about 670 bits of writing from there, found since 1955. This one is on a stick. There is more on the back that nobody can read. Another is on part of a walrus, and it says: Johan owns this.
+now: Bryggens Museum in Bergen keeps them, and has some of the sticks on show.
+more: The museum in Bergen = https://bymuseet.no/en/?p=1692; The stick = https://rundata.info/inscription/n-b149/; The walrus = https://rundata.info/inscription/n-b4/
+
+id: greenland
+at: 72.965, -56.212
+when: About 1300
+name: Three men and three cairns
+where: Kingittorsuaq, an island in the north of Greenland
+says: Erling, Bjarni and Eindridi built these cairns, the Saturday before Rogation Day
+tell: It is the furthest north of anything on this map. It was found in 1824, with the cairns. There are six more signs at the end, and nobody agrees about those.
+now: The National Museum of Denmark in Copenhagen has it.
+more: The Rundata list = https://rundata.info/inscription/gr-1/; Wikipedia = https://en.wikipedia.org/wiki/Kingittorsuaq_Runestone

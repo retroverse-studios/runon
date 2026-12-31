@@ -6,7 +6,7 @@ Tip a bag of runes out on a blanket, and read the ones that land face up.
 
 It is the big web version of [the Atari 2600 cartridge](https://github.com/retroverse-studios/runon-2600), one of [the Fortune Machines](https://fortune.retroverse.studio/).
 
-**Status, 2026-12-31:** a first build that can be played from start to finish. Choose one of three bags, shake it, and tip it out, or take only three. The reading can be kept in the browser with a note, or sent as a link. You can lay out stones of your own, and all 69 runes have a page each, with their old verses. To come: a map, and printing. [`BRIEF.md`](BRIEF.md) is the plan and [`JOURNAL.md`](JOURNAL.md) is the story so far.
+**Status, 2026-12-31:** everything in the brief is built, and it can be played from start to finish. Choose one of three bags, shake it, and tip it out, or take only three. The reading can be kept in the browser with a note, or sent as a link. You can lay out stones of your own, and all 69 runes have a page each, with their old verses. There is a map of 17 real things with runes on them, and a reading prints on one sheet. [`BRIEF.md`](BRIEF.md) is the plan and [`JOURNAL.md`](JOURNAL.md) is the story so far.
 
 It is for fun. There is no scientific evidence that stones in a bag can tell anybody anything, and nothing here predicts anything. Hate groups misuse some runes. This project does not, and the brief says what it does about it.
 
@@ -17,7 +17,7 @@ It is for fun. There is no scientific evidence that stones in a bag can tell any
     pnpm test
     pnpm build
 
-After a build, `node tests/look.mjs OUT` plays it in Chrome at four sizes and leaves pictures in the folder `OUT`. `python3 tools/words.py` makes `src/core/words.json` from the cartridge's words, in `../runon-2600`, `words/pairs.txt` and `words/verses.txt`. `python3 tools/art.py` makes the pictures from the paintings, which are not in the repo.
+After a build, `node tests/look.mjs OUT` plays it in Chrome at four sizes and leaves pictures in the folder `OUT`. `python3 tools/words.py` makes `src/core/words.json` from the cartridge's words, in `../runon-2600`, `words/pairs.txt` and `words/verses.txt`. `python3 tools/art.py` makes the pictures from the paintings, which are not in the repo. `python3 tools/map.py COAST` draws the map from `words/finds.txt` and Natural Earth's `ne_50m_land.geojson`.
 
 ## Who made this, and how
 
