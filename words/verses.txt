@@ -1,0 +1,71 @@
+# The old verses, in their own languages. They were copied by a program from https://en.wikisource.org/wiki/Rune_poems, and all 94 lines of the
+# Old English agree with the page of the book of 1915 there. The Icelandic verses each end with a Latin word and a word for a king, which are left out.
+# A letter or a word in [ ] was put in by an editor. No English translation is here: the one of 1915 is still in copyright in most countries,
+# as Bruce Dickins died in 1978. The app tells each verse in its own words.
+
+[SAXON Old English]
+Feoh | Feoh byþ frofur fira gehwylcum; / sceal ðeah manna gehwylc miclun hyt dælan / gif he wile for drihtne domes hleotan.
+Ur | Ur byþ anmod ond oferhyrned, / felafrecne deor, feohteþ mid hornum / mære morstapa; þæt is modig wuht.
+Thorn | Ðorn byþ ðearle scearp; ðegna gehwylcum / anfeng ys yfyl, ungemetum reþe / manna gehwelcum, ðe him mid resteð.
+Os | Os byþ ordfruma ælere spræce, / wisdomes wraþu ond witena frofur / and eorla gehwam eadnys ond tohiht.
+Rad | Rad byþ on recyde rinca gehwylcum / sefte ond swiþhwæt, ðamðe sitteþ on ufan / meare mægenheardum ofer milpaþas.
+Cen | Cen byþ cwicera gehwam, cuþ on fyre / blac ond beorhtlic, byrneþ oftust / ðær hi æþelingas inne restaþ.
+Gyfu | Gyfu gumena byþ gleng and herenys, / wraþu and wyrþscype and wræcna gehwam / ar and ætwist, ðe byþ oþra leas.
+Wynn | Wenne bruceþ, ðe can weana lyt / sares and sorge and him sylfa hæfþ / blæd and blysse and eac byrga geniht.
+Haegl | Hægl byþ hwitust corna; hwyrft hit of heofones lyfte, / wealcaþ hit windes scura; weorþeþ hit to wætere syððan.
+Nyd | Nyd byþ nearu on breostan; weorþeþ hi þeah oft niþa bearnum / to helpe and to hæle gehwæþre, gif hi his hlystaþ æror.
+Is | Is byþ ofereald, ungemetum slidor, / glisnaþ glæshluttur gimmum gelicust, / flor forste geworuht, fæger ansyne.
+Ger | Ger byþ gumena hiht, ðonne God læteþ, / halig heofones cyning, hrusan syllan / beorhte bleda beornum ond ðearfum.
+Eoh | Eoh byþ utan unsmeþe treow, / heard hrusan fæst, hyrde fyres, / wyrtrumun underwreþyd, wyn on eþle.
+Peorth | Peorð byþ symble plega and hlehter / wlancum [on middum], ðar wigan sittaþ / on beorsele bliþe ætsomne.
+Eolhx | Eolh-secg eard hæfþ oftust on fenne / wexeð on wature, wundaþ grimme, / blode breneð beorna gehwylcne / ðe him ænigne onfeng gedeþ.
+Sigel | Sigel semannum symble biþ on hihte, / ðonne hi hine feriaþ ofer fisces beþ, / oþ hi brimhengest bringeþ to lande.
+Tir | Tir biþ tacna sum, healdeð trywa wel / wiþ æþelingas; a biþ on færylde / ofer nihta genipu, næfre swiceþ.
+Beorc | Beorc byþ bleda leas, bereþ efne swa ðeah / tanas butan tudder, biþ on telgum wlitig, / heah on helme hrysted fægere, / geloden leafum, lyfte getenge.
+Eh | Eh byþ for eorlum æþelinga wyn, / hors hofum wlanc, ðær him hæleþ ymb[e] / welege on wicgum wrixlaþ spræce / and biþ unstyllum æfre frofur.
+Mann | Man byþ on myrgþe his magan leof: / sceal þeah anra gehwylc oðrum swican, / forðum drihten wyle dome sine / þæt earme flæsc eorþan betæcan.
+Lagu | Lagu byþ leodum langsum geþuht, / gif hi sculun neþan on nacan tealtum / and hi sæyþa swyþe bregaþ / and se brimhengest bridles ne gym[eð].
+Ing | Ing wæs ærest mid East-Denum / gesewen secgun, oþ he siððan est / ofer wæg gewat; wæn æfter ran; / ðus Heardingas ðone hæle nemdun.
+Ethel | Eþel byþ oferleof æghwylcum men, / gif he mot ðær rihtes and gerysena on / brucan on bolde bleadum oftast.
+Daeg | Dæg byþ drihtnes sond, deore mannum, / mære metodes leoht, myrgþ and tohiht / eadgum and earmum, eallum brice.
+Ac | Ac byþ on eorþan elda bearnum / flæsces fodor, fereþ gelome / ofer ganotes bæþ; garsecg fandaþ / hwæþer ac hæbbe æþele treowe.
+Aesc | Æsc biþ oferheah, eldum dyre / stiþ on staþule, stede rihte hylt, / ðeah him feohtan on firas monige.
+Yr | Yr byþ æþelinga and eorla gehwæs / wyn and wyrþmynd, byþ on wicge fæger, / fæstlic on færelde, fyrdgeatewa sum.
+Ior | Iar byþ eafix and ðeah a bruceþ / fodres on foldan, hafaþ fægerne eard / wætre beworpen, ðær he wynnum leofaþ.
+Ear | Ear byþ egle eorla gehwylcun, / ðonn[e] fæstlice flæsc onginneþ, / hraw colian, hrusan ceosan / blac to gebeddan; bleda gedreosaþ, / wynna gewitaþ, wera geswicaþ.
+
+[YOUNGER Norwegian]
+Fe | Fé vældr frænda róge; / føðesk ulfr í skóge.
+Ur | Úr er af illu jarne; / opt løypr ræinn á hjarne.
+Thurs | Þurs vældr kvinna kvillu; / kátr værðr fár af illu.
+Oss | Óss er flæstra færða / fǫr; en skalpr er sværða.
+Reid | Ræið kveða rossom væsta; / Reginn sló sværðet bæzta.
+Kaun | Kaun er barna bǫlvan; / bǫl gørver nán fǫlvan.
+Hagall | Hagall er kaldastr korna; / Kristr skóp hæimenn forna.
+Naud | Nauðr gerer næppa koste; / nøktan kælr í froste.
+Is | Ís kǫllum brú bræiða; / blindan þarf at læiða.
+Ar | Ár er gumna góðe; / get ek at ǫrr var Fróðe.
+Sol | Sól er landa ljóme; / lúti ek helgum dóme.
+Tyr | Týr er æinendr ása; / opt værðr smiðr blása.
+Bjarkan | Bjarkan er laufgrønstr líma; / Loki bar flærða tíma.
+Madr | Maðr er moldar auki; / mikil er græip á hauki.
+Logr | Lǫgr er, fællr ór fjalle / foss; en gull ero nosser.
+Yr | Ýr er vetrgrønstr viða; / vænt er, er brennr, at sviða.
+
+[YOUNGER Icelandic]
+Fe | Fé er frænda róg / ok flæðar viti / ok grafseiðs gata
+Ur | Úr er skýja grátr / ok skára þverrir / ok hirðis hatr.
+Thurs | Þurs er kvenna kvöl / ok kletta búi / ok varðrúnar verr.
+Oss | Óss er algingautr / ok ásgarðs jöfurr, / ok valhallar vísi.
+Reid | Reið er sitjandi sæla / ok snúðig ferð / ok jórs erfiði.
+Kaun | Kaun er barna böl / ok bardaga [för] / ok holdfúa hús.
+Hagall | Hagall er kaldakorn / ok krapadrífa / ok snáka sótt.
+Naud | Nauð er Þýjar þrá / ok þungr kostr / ok vássamlig verk.
+Is | Íss er árbörkr / ok unnar þak / ok feigra manna fár.
+Ar | Ár er gumna góði / ok gott sumar / algróinn akr.
+Sol | Sól er skýja skjöldr / ok skínandi röðull / ok ísa aldrtregi.
+Tyr | Týr er einhendr áss / ok ulfs leifar / ok hofa hilmir.
+Bjarkan | Bjarkan er laufgat lim / ok lítit tré / ok ungsamligr viðr.
+Madr | Maðr er manns gaman / ok moldar auki / ok skipa skreytir.
+Logr | Lögr er vellanda vatn / ok viðr ketill / ok glömmungr grund.
+Yr | Ýr er bendr bogi / ok brotgjarnt járn / ok fífu fárbauti.

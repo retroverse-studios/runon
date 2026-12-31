@@ -7,8 +7,8 @@ const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const SPOTS = [-.52, 0, .52];
 
 /** The blanket under the tree, and the stones on it. With a film they tumble out first. */
-export function Blanket({ stones, few, film, lit, chosen, peek, onStone, onRest, children }: {
-  stones: Stone[]; few?: boolean; film?: Film | null; lit?: number[]; chosen?: number | null; peek?: boolean; onStone?: (n: number) => void; onRest?: () => void; children?: React.ReactNode;
+export function Blanket({ stones, few, film, lit, chosen, peek, onStone, onRest, onMove, children }: {
+  stones: Stone[]; few?: boolean; film?: Film | null; lit?: number[]; chosen?: number | null; peek?: boolean; onStone?: (n: number) => void; onRest?: () => void; onMove?: (n: number, x: number, y: number) => void; children?: React.ReactNode;
 }) {
   const box = useRef<HTMLUListElement>(null), rest = useRef(onRest); rest.current = onRest;
   const [moving, setMoving] = useState(!!film && !still());
@@ -31,15 +31,27 @@ export function Blanket({ stones, few, film, lit, chosen, peek, onStone, onRest,
     show(0); id = requestAnimationFrame(run);
     return () => cancelAnimationFrame(id);
   }, [film]);
+  // Somebody's own stones can be moved, by dragging or with the arrow keys.
+  const held = useRef(0);
+  const drag = (n: number) => onMove && {
+    onPointerDown: (e: React.PointerEvent) => { held.current = n + 1; try { (e.currentTarget as Element).setPointerCapture(e.pointerId); } catch { /* the arrow keys still work */ } },
+    onPointerMove: (e: React.PointerEvent) => {
+      if (held.current !== n + 1) return;
+      const s = box.current!.parentElement!, r = s.getBoundingClientRect(), css = getComputedStyle(s), v = (k: string) => parseFloat(css.getPropertyValue(k)), at = (d: number) => d / r.width * 100;
+      onMove(n, (at(e.clientX - r.left) - v('--cx')) / v('--rx'), (at(e.clientY - r.top) - v('--cy')) / v('--ry'));
+    },
+    onPointerUp: () => { held.current = 0; }, onPointerCancel: () => { held.current = 0; },
+    onKeyDown: (e: React.KeyboardEvent) => { const d = ({ ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] } as Record<string, number[]>)[e.key], s = stones.find((s) => s.n === n); if (d && s) { e.preventDefault(); onMove(n, s.x + d[0]! * .06, s.y + d[1]! * .06); } },
+  };
   return (
-    <div className="scene" data-few={few || undefined} data-moving={moving || undefined}>
+    <div className="scene" data-own={!!onMove || undefined} data-few={few || undefined} data-moving={moving || undefined}>
       <picture><source media="(max-width: 760px)" srcSet="./art/tall.webp" width="756" height="1200" /><img src="./art/wide.webp" width="1308" height="872" alt="A grey wool blanket on the snow, under a great tree, with northern lights in the sky. There is a lantern beside it, and a red squirrel looks on." /></picture>
       <ul ref={box}>
         {stones.map((s) => {
           const r = rune(s.n), seen = s.up || !!peek, style = { '--x': s.x, '--y': s.y, '--turn': few ? lean(s) / 4 : lean(s), zIndex: 10 + Math.round((s.y + 1) * 40) } as React.CSSProperties;
           return (
             <li key={s.n} style={style} data-up={seen || undefined} data-peek={(!s.up && peek) || undefined} data-lit={lit?.includes(s.n) || undefined} data-dim={(lit && !lit.includes(s.n)) || undefined}>
-              <button disabled={!seen || moving} tabIndex={seen ? undefined : -1} aria-pressed={seen ? chosen === s.n : undefined} aria-label={seen ? `${r.name}, ${r.means}` : 'A stone, face down'} onClick={() => onStone?.(s.n)}>
+              <button disabled={!seen || moving} tabIndex={seen ? undefined : -1} aria-pressed={seen ? chosen === s.n : undefined} aria-label={seen ? `${r.name}, ${r.means}` : 'A stone, face down'} onClick={() => onStone?.(s.n)} {...drag(s.n)}>
                 <span className="body"><Piece n={s.n} /></span>
               </button>
             </li>

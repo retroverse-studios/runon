@@ -4,7 +4,8 @@ import type { Reading } from './link';
 import { BAGS, bagOf, rune } from './runes';
 
 export interface Part { name: string; at: number[]; says: string; why: string }
-export interface Told { bag: number; parts: Part[]; up: number; down: number[] }
+/** `seen` are the face-down ones that are on the blanket, and can be turned over. */
+export interface Told { bag: number; parts: Part[]; up: number; down: number[]; seen: number }
 const PLACES = ['How it is', 'The snag', 'Something to try'];
 
 /** The face-up stones, nearest to the middle first. */
@@ -32,7 +33,7 @@ export function gap(up: Stone[]): { x: number; y: number; where: string } {
 const three = (ns: number[], why: string[]): Part[] => ns.map((n, i) => ({ name: PLACES[i]!, at: [n], says: rune(n).says[i]!, why: why[i]! }));
 
 export function tell(r: Reading): Told {
-  if ('hand' in r) return { bag: bagOf(r.hand[0]!), parts: three(r.hand, ['The first stone out.', 'The second stone.', 'The third stone.']), up: 3, down: [] };
+  if ('hand' in r) return { bag: bagOf(r.hand[0]!), parts: three(r.hand, ['The first stone out.', 'The second stone.', 'The third stone.']), up: 3, down: [], seen: 0 };
   const up = upward(r.cast), parts = three(up.slice(0, 3).map((s) => s.n), ['The nearest to the middle, and the middle is you.', 'The next nearest.', 'And the third.']);
   if (up.length > 3) {
     const [a, b] = together(up)!, last = up[up.length - 1]!;
@@ -40,7 +41,7 @@ export function tell(r: Reading): Told {
     parts.push({ name: 'Only passing', at: [last.n], says: rune(last.n).says[0]!, why: 'The furthest away. It has not much to do with you, so let it go by.' });
     parts.push({ name: 'The gap', at: [], says: `Nothing landed face up ${gap(up).where}. What had you hoped to see there?`, why: 'The biggest empty place on the blanket.' });
   }
-  return { bag: r.cast.bag, parts, up: up.length, down: r.cast.stones.filter((s) => !s.up).map((s) => s.n) };
+  return { bag: r.cast.bag, parts, up: up.length, down: r.cast.stones.filter((s) => !s.up).map((s) => s.n), seen: r.cast.stones.filter((s) => !s.up && !s.off).length };
 }
 
 /** A reading in a few words, for the shelf. */

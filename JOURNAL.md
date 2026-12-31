@@ -13,3 +13,11 @@
 - **What went wrong.** Names were hidden behind other stones, so they lie over all of them now. The stones gathered at the bottom until the pour was made gentler. In a shared link, two stones at the same distance could change places, because of rounding, and a test caught it. Soft shadows on 29 moving stones were slow to draw, and they are painted now.
 
 **Live, 2026-12-31.** Michael said yes, and it went up at [runon.retroverse.studio](https://runon.retroverse.studio/) the same day.
+
+**All 69, and stones of your own, 2026-12-31.** Michael said to carry on with these two.
+
+- **The verses.** The brief wanted the English translation of 1915. Its author, Bruce Dickins, died in 1978, so it is free to use in the United States and still in copyright in most other places. The poems themselves are hundreds of years old. So the page shows them in Old English, Norwegian and Icelandic, and says what they mean in our own words.
+- **The oldest row has none,** and its pages say so. No poem about it survives.
+- **The same letter in the other rows** is linked from each page, for the 24 where the rows match.
+- **Your own stones.** Pick the ones that landed face up, and drag each to where it lies. The rest are left out of the picture, because nobody needs to say where a face-down stone fell. The link keeps that difference.
+- **What went wrong.** On a phone the blanket was going to stay at the top while the stones were picked, and it left no room to pick them. It comes after them now.

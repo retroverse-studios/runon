@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { lean, near, TALL, tip, WIDE, type Cast } from '../src/core/cast';
+import { inside, lean, near, own, TALL, tip, WIDE, type Cast } from '../src/core/cast';
 import { draw } from '../src/core/dice';
 import { link, unlink } from '../src/core/link';
-import { BAGS, bagOf, rune, RUNES } from '../src/core/runes';
+import { BAGS, bagOf, bySlug, kin, kinned, rune, RUNES, slug } from '../src/core/runes';
 import { merge, pack, put, read, type Box } from '../src/core/shelf';
 import { gap, tell, title, together, upward } from '../src/core/tell';
 
@@ -14,6 +14,18 @@ const throws = (bag: number, many: number) => { const roll = loaded(bag * 1000 +
 describe('the bags', () => {
   it('have 24, 16 and 29 runes, each once', () => { expect(BAGS.map((b) => b.count)).toEqual([24, 16, 29]); expect(RUNES).toHaveLength(69); expect(BAGS.every((b) => new Set(RUNES.slice(b.first, b.first + b.count).map((r) => r.name)).size === b.count)).toBe(true); });
   it('mark the twelve that hate groups use', () => expect(RUNES.filter((r) => r.misused).map((r) => r.name).sort()).toEqual(['Algiz', 'Eolhx', 'Ethel', 'Madr', 'Othala', 'Sigel', 'Sol', 'Sowilo', 'Tir', 'Tiwaz', 'Tyr', 'Yr']));
+});
+
+describe('the runes', () => {
+  it('each have an address of their own', () => { expect(new Set(RUNES.map((_, n) => slug(n))).size).toBe(69); RUNES.forEach((_, n) => expect(bySlug(slug(n))).toBe(n)); expect(bySlug('elder-nope')).toBe(-1); });
+  it('are matched with the same letter in the other rows', () => { expect(kinned).toHaveLength(24); kinned.forEach((k, i) => { expect(k[0]).toBe(i); expect(k).toHaveLength(3); }); const all = kinned.flat().filter((k) => k >= 0); expect(new Set(all).size).toBe(all.length); expect(kinned.filter((k) => k[1] === -1)).toHaveLength(9); expect(kin(0).map((n) => rune(n).name)).toEqual(['Fe', 'Feoh']); });
+  it('have a verse in English, two in the north, and none in the oldest row', () => { expect(BAGS.map((b) => RUNES.slice(b.first, b.first + b.count).every((r, _, l) => r.verses.length === l[0]!.verses.length) && RUNES[b.first]!.verses.map((v) => v.tongue))).toEqual([[], ['Norwegian', 'Icelandic'], ['Old English']]); expect(RUNES.flatMap((r) => r.verses).every((v) => v.lines.length > 1 && v.lines.every((l) => /^[\p{L}\s[\].,;:-]+$/u.test(l)))).toBe(true); });
+});
+
+describe('somebody’s own stones', () => {
+  const up = [{ n: 41, x: .5, y: -.2 }, { n: 68, x: 0, y: 0 }, { n: 50, x: -.3, y: .7 }], cast = own(2, up);
+  it('go in a link, with the ones that nobody saw left out', () => { const back = unlink(link({ cast })) as { cast: Cast }; expect(back.cast).toEqual(cast); expect(back.cast.stones.filter((s) => s.off)).toHaveLength(26); expect(tell(back)).toMatchObject({ up: 3, seen: 0 }); expect(tell(back).parts[0]!.at).toEqual([68]); });
+  it('stay on the blanket when they are dragged off it', () => { for (const [x, y] of [[3, 0], [0, -9], [.5, .5], [-2, 2]]) { const p = inside(x!, y!); expect(Math.hypot(p.x, p.y)).toBeLessThan(.98); } expect(inside(.5, .5).x).toBeCloseTo(.5, 1); });
 });
 
 describe('a throw', () => {

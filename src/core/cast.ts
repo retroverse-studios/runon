@@ -5,7 +5,8 @@
 import { below, between, dice, type Roll } from './dice';
 import { BAGS } from './runes';
 
-export interface Stone { n: number; x: number; y: number; up: boolean }
+/** `off`: when somebody lays out stones of their own, they only say where the face-up ones are. */
+export interface Stone { n: number; x: number; y: number; up: boolean; off?: boolean }
 export interface Cast { bag: number; stones: Stone[] }
 /** The room a stone wants, across and down. They are taller than they are wide, and have a name under them. */
 export const WIDE = .26, TALL = .28;
@@ -63,3 +64,11 @@ function push(x: number[], y: number[], z: number[], much: number, mouth: number
     if (r > 1 && y[i]! > mouth) { x[i]! /= r; y[i]! /= r; }
   }
 }
+
+/** A throw of somebody's own stones, from the ones that landed face up. The rest are down, and nobody said where. */
+export function own(bag: number, up: { n: number; x: number; y: number }[]): Cast {
+  const { first, count } = BAGS[bag]!;
+  return { bag, stones: Array.from({ length: count }, (_, i) => { const s = up.find((u) => u.n === first + i); return s ? { n: s.n, x: near(s.x), y: near(s.y), up: true } : { n: first + i, x: 0, y: 0, up: false, off: true }; }) };
+}
+/** The nearest place to this one that is on the blanket. */
+export const inside = (x: number, y: number) => { const r = Math.max(1, Math.hypot(x, y) / FAR); return { x: near(x / r), y: near(y / r) }; };

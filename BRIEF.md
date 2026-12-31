@@ -16,7 +16,7 @@ The cartridge draws three stones from a bag. This tips the whole bag out. The st
 1. **The throw.** Hold to shake and let go to tip them out. On a phone, shake the phone. Three bags: stone, wood and bone.
 2. **Three stones** as well, one at a time, as on the cartridge. Its readings open here, from the same link.
 3. **Your own stones.** Tip out a real bag, and say what landed where.
-4. **All 69 to browse,** with the old verses in Bruce Dickins' translation of 1915 beside our own words.
+4. **All 69 to browse,** with the old verses in their own languages, and what they say in our own words. The brief first said Bruce Dickins' English of 1915. He died in 1978, so that is still in copyright in most countries.
 5. **Real ones.** A map of things people wrote with these letters: a comb, a walrus skull, a stick that says *come home*. Each with where it was found and where you can see it.
 6. **Saved readings,** with the question and a note, kept in the browser and nowhere else. No account and no server.
 7. **A reading to print.** The beginner's book is on the cartridge's page, and the front page links to it.
@@ -38,7 +38,7 @@ The cartridge's rules hold here.
 2. The throw: how stones tumble, land and stop, and a test that it is fair. **Built,** 2026-12-31.
 3. The reading, and the longer words for the middle, the pairs and the gaps. **Built,** 2026-12-31.
 4. The front page, three stones, the cartridge's links, and saved readings. **Built,** 2026-12-31.
-5. All 69 and their verses.
+5. All 69 and their verses, and stones of your own. **Built,** 2026-12-31.
 6. The map.
 
 ## To check before it goes on a page

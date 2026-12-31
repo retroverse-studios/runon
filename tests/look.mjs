@@ -31,7 +31,23 @@ async function visit(name, w, h, few) {
   await ev('document.querySelectorAll(".scene li[data-up] button")[1].click(); [...document.querySelectorAll(".told button")].find(b=>/Turn them over/.test(b.textContent))?.click()'); await nap(500); await shot('5chosen');
   ok(await ev('/ of (24|16|29): /.test(document.querySelector(".look .about h3")?.textContent)'), `${name}: tapping a stone tells its name and place`);
   const link = await ev('location.href'), said = await ev('document.querySelector(".parts").innerText'); await send('Page.navigate', { url: 'about:blank' }); await send('Page.navigate', { url: link }); await nap(1200);
-  ok(await ev('document.querySelector(".parts").innerText') === said, `${name}: the link brings the same reading back`); ok(!errs.length, `${name}: no errors ${errs.join('; ')}`); ws.close();
+  ok(await ev('document.querySelector(".parts").innerText') === said, `${name}: the link brings the same reading back`); 
+  // the other pages
+  const goTo = async (h) => { await ev(`location.hash=${JSON.stringify(h)}`); await nap(700); };
+  await goTo('#runes'); await fits('the page of runes'); ok(await ev('document.querySelectorAll(".row li b").length') === 69, `${name}: all 69 runes are there`); await shot('6runes', true);
+  for (const h of ['#rune-saxon-ing', '#rune-younger-tyr', '#rune-elder-othala']) { await goTo(h); await fits(h); ok(await ev('document.querySelector("h1").textContent.toLowerCase()') === h.split('-')[2], `${name}: ${h} opens`); await shot('7' + h.split('-')[2], true); }
+  await goTo('#own'); await fits('your own stones'); await ev('document.querySelectorAll(".how-many input")[' + (few ? 1 : 0) + '].click()'); await nap(200);
+  for (const k of [7, 2, 19]) await ev(`document.querySelectorAll(".tray button")[${k}].click()`); await nap(200);
+  if (!few) {
+    await ev('document.querySelector(".scene").scrollIntoView({block:"center"})'); await nap(600);
+    const at = () => ev('(()=>{const r=document.querySelectorAll(".scene ul:first-of-type li button")[1].getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]})()'), [a, b] = await at(), d = w < 700 ? 70 : 120;
+    await mouse('mousePressed', a, b); for (let k = 1; k <= 6; k++) await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: a + d * k / 6, y: b + 40 * k / 6, button: 'left', buttons: 1 }); await mouse('mouseReleased', a + d, b + 40); await nap(200);
+    const [c2, d2] = await at(); ok(Math.abs(c2 - a - d) < 6 && Math.abs(d2 - b - 40) < 6, `${name}: a stone goes where it is dragged (${(c2 - a).toFixed(0)}, ${(d2 - b).toFixed(0)})`);
+  }
+  await shot('8own', true); await ev('document.querySelector(".own .go").click()'); await nap(900);
+  ok(await ev('document.querySelector(".told h1").textContent') === (few ? 'Your three stones' : '3 landed face up') && await ev('document.querySelectorAll(".parts li").length') === 3, `${name}: my own stones are read`); await shot('9ownread', true);
+  await ev('history.back()'); await nap(700); ok(await ev('document.querySelector("h1").textContent') === 'Your own stones', `${name}: back goes back`);
+  ok(!errs.length, `${name}: no errors ${errs.join('; ')}`); ws.close();
 }
 await visit(...SIZES[only]).catch((e) => ok(false, e.message));
 c.kill(); srv.close(); await nap(300); fs.rmSync(dir, { recursive: true, force: true }); process.exit(bad ? 1 : 0);

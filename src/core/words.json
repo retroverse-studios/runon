@@ -72,7 +72,8 @@
 "old": "Cattle, and so wealth, because cattle were what people counted. Money you could milk.",
 "now": "Count what you have, including the things nobody would steal. Then look at what it costs you to keep.",
 "thing": "A full purse",
-"sort": "that costs money to keep"
+"sort": "that costs money to keep",
+"verses": []
 },
 {
 "name": "Uruz",
@@ -106,7 +107,8 @@
 "old": "The aurochs, a wild ox as tall as a tall man. The last one died in Poland in 1627.",
 "now": "Strength with nowhere to go knocks things over. Give yours a job, and a gate it is allowed to go through.",
 "thing": "A great deal of push",
-"sort": "that will not fit in the kitchen"
+"sort": "that will not fit in the kitchen",
+"verses": []
 },
 {
 "name": "Thurisaz",
@@ -146,7 +148,8 @@
 "old": "A giant, of the kind that gods in the stories were always quarrelling with. In England the name was changed to a thorn.",
 "now": "Some large things can be left alone. Ask whether this one is really in your way, or whether you like the argument.",
 "thing": "A giant in the lane",
-"sort": "that gets bigger if you poke it"
+"sort": "that gets bigger if you poke it",
+"verses": []
 },
 {
 "name": "Ansuz",
@@ -192,7 +195,8 @@
 "old": "A god, one of the family that Odin belonged to.",
 "now": "A message is wasted on somebody who is planning a reply. Find out what was said before you decide what was meant.",
 "thing": "A message",
-"sort": "that you have not listened to yet"
+"sort": "that you have not listened to yet",
+"verses": []
 },
 {
 "name": "Raido",
@@ -230,7 +234,8 @@
 "old": "A ride, or a journey. The word is still in English, hardly changed.",
 "now": "A journey has a middle, and the middle is where you find out what you forgot. Look after whatever is carrying you.",
 "thing": "A long ride",
-"sort": "with no hurry at the other end"
+"sort": "with no hurry at the other end",
+"verses": []
 },
 {
 "name": "Kauna",
@@ -260,7 +265,8 @@
 "old": "Nobody is sure. The Norse name means a sore, and the English one means a torch.",
 "now": "Take it as a sore spot, since that is the better guess for this row. It wants air and a little time, and fewer visits from your finger.",
 "thing": "A sore spot",
-"sort": "that stings when you touch it"
+"sort": "that stings when you touch it",
+"verses": []
 },
 {
 "name": "Gebo",
@@ -296,7 +302,8 @@
 "old": "A gift. One old Norse poem says that a gift always looks for another in return.",
 "now": "Look at what has gone back and forth lately, and whether anybody is keeping count. If it is you, stop.",
 "thing": "A present",
-"sort": "with a string on it"
+"sort": "with a string on it",
+"verses": []
 },
 {
 "name": "Wunjo",
@@ -336,7 +343,8 @@
 "old": "Joy, the comfortable sort.",
 "now": "It is allowed to be fine. Notice it out loud, preferably to somebody who had a hand in it.",
 "thing": "A good mood",
-"sort": "that is allowed"
+"sort": "that is allowed",
+"verses": []
 },
 {
 "name": "Hagalaz",
@@ -382,7 +390,8 @@
 "old": "Hail.",
 "now": "It comes down hard, it is not about you, and it stops. Save your repairs until it has finished.",
 "thing": "A hard shower",
-"sort": "that is over sooner than you think"
+"sort": "that is over sooner than you think",
+"verses": []
 },
 {
 "name": "Naudiz",
@@ -418,7 +427,8 @@
 "old": "Need, and also being forced. Old Norse and Old English used the same word for both.",
 "now": "A shortage can be a good teacher. Work out which part of this you need and which part you are used to.",
 "thing": "A shortage",
-"sort": "that you could mend from the drawer"
+"sort": "that you could mend from the drawer",
+"verses": []
 },
 {
 "name": "Isaz",
@@ -444,7 +454,8 @@
 "old": "Ice. It is one straight stroke, the simplest rune there is.",
 "now": "Stillness is hard to sit with. You can wait on purpose, which feels quite different from being stuck.",
 "thing": "A standstill",
-"sort": "that looks more solid than it is"
+"sort": "that looks more solid than it is",
+"verses": []
 },
 {
 "name": "Jera",
@@ -488,7 +499,8 @@
 "old": "A year, and mostly the good part of it, the harvest. It is the same word as our year.",
 "now": "Things have a season, and pulling does not help. Do the job that belongs to this week.",
 "thing": "A good crop",
-"sort": "that will be ready when it is ready"
+"sort": "that will be ready when it is ready",
+"verses": []
 },
 {
 "name": "Eihwaz",
@@ -534,7 +546,8 @@
 "old": "The yew, a tree that can live for more than a thousand years. Which sound the rune stood for is still argued about.",
 "now": "Take the long view for a minute. Would this matter to a tree?",
 "thing": "A tough old thing",
-"sort": "that bends and does not break"
+"sort": "that bends and does not break",
+"verses": []
 },
 {
 "name": "Pertho",
@@ -598,7 +611,8 @@
 "old": "Nobody knows. People have suggested a dice cup, a pear tree and a chess piece, and there is no proof for any of them.",
 "now": "Here is a rune that admits it. Leave the question open for a day, and see who rushes to close it.",
 "thing": "A mystery",
-"sort": "that nobody can explain"
+"sort": "that nobody can explain",
+"verses": []
 },
 {
 "name": "Algiz",
@@ -639,7 +653,8 @@
 "now": "An elk looks up often and seldom panics. Find out what the noise was before you run from it.",
 "misused": true,
 "thing": "A pair of pricked ears",
-"sort": "that has heard a noise"
+"sort": "that has heard a noise",
+"verses": []
 },
 {
 "name": "Sowilo",
@@ -678,7 +693,8 @@
 "now": "A good light shows the dust as well. Use it while you have it, and be kind about the dust.",
 "misused": true,
 "thing": "A clear view",
-"sort": "that everybody else can see too"
+"sort": "that everybody else can see too",
+"verses": []
 },
 {
 "name": "Tiwaz",
@@ -719,7 +735,8 @@
 "now": "Look at what you promised, and what it is costing. If it is still right, carry on. If it is not, say so to the person concerned.",
 "misused": true,
 "thing": "A promise",
-"sort": "that has a price"
+"sort": "that has a price",
+"verses": []
 },
 {
 "name": "Berkanan",
@@ -761,7 +778,8 @@
 "old": "The birch, one of the first trees to grow back on bare ground.",
 "now": "A small start does not need an audience. Give it water and a week.",
 "thing": "A small green start",
-"sort": "that is better left alone"
+"sort": "that is better left alone",
+"verses": []
 },
 {
 "name": "Ehwaz",
@@ -799,7 +817,8 @@
 "old": "A horse.",
 "now": "Somebody or something is carrying half of this. Agree on the direction, then say thank you.",
 "thing": "A good partnership",
-"sort": "that takes two to carry"
+"sort": "that takes two to carry",
+"verses": []
 },
 {
 "name": "Mannaz",
@@ -843,7 +862,8 @@
 "old": "A person, or people altogether.",
 "now": "Everybody in this is a person, the difficult one included. It is quicker to ask them than to guess.",
 "thing": "An ordinary person",
-"sort": "with somebody you know in it"
+"sort": "with somebody you know in it",
+"verses": []
 },
 {
 "name": "Laguz",
@@ -879,7 +899,8 @@
 "old": "Water, or a lake.",
 "now": "You cannot argue with water, but you can learn which way it is going. Rest your arms for a moment and look.",
 "thing": "A stretch of water",
-"sort": "that is deeper than it looks"
+"sort": "that is deeper than it looks",
+"verses": []
 },
 {
 "name": "Ingwaz",
@@ -917,7 +938,8 @@
 "old": "Ing, a god or a hero whose people may have named themselves after him.",
 "now": "Something is getting ready where nobody can see it. Finish it before you announce it.",
 "thing": "A secret",
-"sort": "that is not ready to show"
+"sort": "that is not ready to show",
+"verses": []
 },
 {
 "name": "Othala",
@@ -956,7 +978,8 @@
 "now": "Be glad of where you come from, and leave the gate open. An inheritance is for looking after and for passing on.",
 "misused": true,
 "thing": "A family matter",
-"sort": "that was handed down to you"
+"sort": "that was handed down to you",
+"verses": []
 },
 {
 "name": "Dagaz",
@@ -994,7 +1017,8 @@
 "old": "Day.",
 "now": "Whatever went on last night, it is a different day now. What would you do first if you had not already decided?",
 "thing": "A fresh morning",
-"sort": "that looks different by daylight"
+"sort": "that looks different by daylight",
+"verses": []
 },
 {
 "name": "Fe",
@@ -1040,7 +1064,24 @@
 "old": "Wealth. The Norwegian verse says that it sets a family quarrelling, and that the wolf grows up in the forest.",
 "now": "Money is seldom only about money. If there is a quarrel, look for what it is really about, and buy the lunch.",
 "thing": "Some money in the family",
-"sort": "that cousins will want to talk about"
+"sort": "that cousins will want to talk about",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Fé vældr frænda róge;",
+"føðesk ulfr í skóge."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Fé er frænda róg",
+"ok flæðar viti",
+"ok grafseiðs gata"
+]
+}
+]
 },
 {
 "name": "Ur",
@@ -1074,7 +1115,24 @@
 "old": "In the Icelandic verse it is drizzle: the clouds crying, the hay ruined and the shepherd cross. The Norwegian one has it as waste from bad iron.",
 "now": "It is a nuisance, and nothing worse. Save what can be saved, then have a proper grumble with somebody.",
 "thing": "A wet afternoon",
-"sort": "with drizzle on it"
+"sort": "with drizzle on it",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Úr er af illu jarne;",
+"opt løypr ræinn á hjarne."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Úr er skýja grátr",
+"ok skára þverrir",
+"ok hirðis hatr."
+]
+}
+]
 },
 {
 "name": "Thurs",
@@ -1114,7 +1172,24 @@
 "old": "A giant. The Icelandic verse has him living in a cliff, married to a giantess.",
 "now": "Somebody is being loud, and you do not have to match them. Cliffs are used to being shouted at.",
 "thing": "A loud voice",
-"sort": "that is best not answered"
+"sort": "that is best not answered",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Þurs vældr kvinna kvillu;",
+"kátr værðr fár af illu."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Þurs er kvenna kvöl",
+"ok kletta búi",
+"ok varðrúnar verr."
+]
+}
+]
 },
 {
 "name": "Oss",
@@ -1160,7 +1235,24 @@
 "old": "A river mouth in the Norwegian verse, which says that most journeys go that way. In the Icelandic one it is Odin.",
 "now": "You are where the river meets the sea, and that is a place to leave from. Check the tide, and go.",
 "thing": "A way out to sea",
-"sort": "that goes with the tide"
+"sort": "that goes with the tide",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Óss er flæstra færða",
+"fǫr; en skalpr er sværða."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Óss er algingautr",
+"ok ásgarðs jöfurr,",
+"ok valhallar vísi."
+]
+}
+]
 },
 {
 "name": "Reid",
@@ -1198,7 +1290,24 @@
 "old": "Riding. The verses say that it is a joy to the rider and hard work for the horse.",
 "now": "Somebody is having a lovely time, and somebody is doing the carrying. Find out which one you are, and swap for a while.",
 "thing": "A fine ride",
-"sort": "that is hard work for somebody else"
+"sort": "that is hard work for somebody else",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Ræið kveða rossom væsta;",
+"Reginn sló sværðet bæzta."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Reið er sitjandi sæla",
+"ok snúðig ferð",
+"ok jórs erfiði."
+]
+}
+]
 },
 {
 "name": "Kaun",
@@ -1234,7 +1343,24 @@
 "old": "A sore. Both verses are grim about it, because children died of such things.",
 "now": "Something hurts, and it is worth being careful with. Look after it properly once, and then leave it alone.",
 "thing": "A small ache",
-"sort": "that wants leaving alone"
+"sort": "that wants leaving alone",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Kaun er barna bǫlvan;",
+"bǫl gørver nán fǫlvan."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Kaun er barna böl",
+"ok bardaga [för]",
+"ok holdfúa hús."
+]
+}
+]
 },
 {
 "name": "Hagall",
@@ -1280,7 +1406,24 @@
 "old": "Hail, which the verses call the coldest corn. The Icelandic one says that snakes fall ill of it.",
 "now": "You cannot bake anything out of this. Let it melt, and then see what is left to work with.",
 "thing": "A cold snap",
-"sort": "that melts"
+"sort": "that melts",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Hagall er kaldastr korna;",
+"Kristr skóp hæimenn forna."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Hagall er kaldakorn",
+"ok krapadrífa",
+"ok snáka sótt."
+]
+}
+]
 },
 {
 "name": "Naud",
@@ -1316,7 +1459,24 @@
 "old": "Need. The Norwegian verse says that it leaves few choices, and that a naked man is cold in the frost.",
 "now": "When there is only one thing to do, at least you can stop deciding. Borrow what you are missing.",
 "thing": "A tight corner",
-"sort": "that leaves you one thing to do"
+"sort": "that leaves you one thing to do",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Nauðr gerer næppa koste;",
+"nøktan kælr í froste."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Nauð er Þýjar þrá",
+"ok þungr kostr",
+"ok vássamlig verk."
+]
+}
+]
 },
 {
 "name": "Is",
@@ -1342,7 +1502,24 @@
 "old": "Ice, a wide bridge in the Norwegian verse, which adds that the blind have to be led across.",
 "now": "There is a way over that was not there before, and it will not last. Go carefully, and take somebody's arm.",
 "thing": "A bridge of ice",
-"sort": "that will hold if you go slowly"
+"sort": "that will hold if you go slowly",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Ís kǫllum brú bræiða;",
+"blindan þarf at læiða."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Íss er árbörkr",
+"ok unnar þak",
+"ok feigra manna fár."
+]
+}
+]
 },
 {
 "name": "Ar",
@@ -1378,7 +1555,24 @@
 "old": "A good year. The Norwegian verse remembers Frodi, a king who was generous.",
 "now": "There is enough at the moment. The verse is about what a king did with his share, so do something with yours.",
 "thing": "A good year",
-"sort": "with enough to go round"
+"sort": "with enough to go round",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Ár er gumna góðe;",
+"get ek at ǫrr var Fróðe."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Ár er gumna góði",
+"ok gott sumar",
+"algróinn akr."
+]
+}
+]
 },
 {
 "name": "Sol",
@@ -1413,7 +1607,24 @@
 "now": "Something is thawing. Stand where the light is, and do not take the credit for it.",
 "misused": true,
 "thing": "A thaw",
-"sort": "that warms everybody the same"
+"sort": "that warms everybody the same",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Sól er landa ljóme;",
+"lúti ek helgum dóme."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Sól er skýja skjöldr",
+"ok skínandi röðull",
+"ok ísa aldrtregi."
+]
+}
+]
 },
 {
 "name": "Tyr",
@@ -1454,7 +1665,24 @@
 "now": "Something was given up so that a promise could be kept. Be proud of it, and do not lose the other hand proving it.",
 "misused": true,
 "thing": "A brave act",
-"sort": "that cost somebody a hand"
+"sort": "that cost somebody a hand",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Týr er æinendr ása;",
+"opt værðr smiðr blása."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Týr er einhendr áss",
+"ok ulfs leifar",
+"ok hofa hilmir."
+]
+}
+]
 },
 {
 "name": "Bjarkan",
@@ -1496,7 +1724,24 @@
 "old": "A birch twig. The Norwegian verse says that it has the greenest leaves, and then that Loki got away with his lies.",
 "now": "A small green thing is doing well. Leave out the clever trick. You do not need it.",
 "thing": "A green branch",
-"sort": "with a clever trick behind it"
+"sort": "with a clever trick behind it",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Bjarkan er laufgrønstr líma;",
+"Loki bar flærða tíma."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Bjarkan er laufgat lim",
+"ok lítit tré",
+"ok ungsamligr viðr."
+]
+}
+]
 },
 {
 "name": "Madr",
@@ -1545,7 +1790,24 @@
 "now": "Both verses are right. Go and find somebody, and be easy to get on with for an hour.",
 "misused": true,
 "thing": "A good friend",
-"sort": "that is better with company"
+"sort": "that is better with company",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Maðr er moldar auki;",
+"mikil er græip á hauki."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Maðr er manns gaman",
+"ok moldar auki",
+"ok skipa skreytir."
+]
+}
+]
 },
 {
 "name": "Logr",
@@ -1581,7 +1843,24 @@
 "old": "Water. In the Norwegian verse it falls down a mountain, and in the Icelandic one it is where the fish live.",
 "now": "From underneath it is a crash, and from across the valley it is beautiful. Stand a bit further back.",
 "thing": "A waterfall",
-"sort": "that looks best from further back"
+"sort": "that looks best from further back",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Lǫgr er, fællr ór fjalle",
+"foss; en gull ero nosser."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Lögr er vellanda vatn",
+"ok viðr ketill",
+"ok glömmungr grund."
+]
+}
+]
 },
 {
 "name": "Yr",
@@ -1630,7 +1909,24 @@
 "now": "You have kept your leaves while everybody else dropped theirs. That is useful in January. Do not set fire to it to impress people.",
 "misused": true,
 "thing": "An evergreen",
-"sort": "that keeps its leaves on in winter"
+"sort": "that keeps its leaves on in winter",
+"verses": [
+{
+"tongue": "Norwegian",
+"lines": [
+"Ýr er vetrgrønstr viða;",
+"vænt er, er brennr, at sviða."
+]
+},
+{
+"tongue": "Icelandic",
+"lines": [
+"Ýr er bendr bogi",
+"ok brotgjarnt járn",
+"ok fífu fárbauti."
+]
+}
+]
 },
 {
 "name": "Feoh",
@@ -1676,7 +1972,17 @@
 "old": "Wealth. The verse says that it is a comfort to everybody, and that everybody should give a good deal of it away.",
 "now": "Be comfortable, then be generous, in that order. The verse thinks somebody important is watching.",
 "thing": "A bit of comfort",
-"sort": "that is meant to be shared"
+"sort": "that is meant to be shared",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Feoh byþ frofur fira gehwylcum;",
+"sceal ðeah manna gehwylc miclun hyt dælan",
+"gif he wile for drihtne domes hleotan."
+]
+}
+]
 },
 {
 "name": "Ur",
@@ -1710,7 +2016,17 @@
 "old": "The aurochs. The verse has a proud beast with great horns that fights with them and walks the moors.",
 "now": "You are in the mood for a fight. The verse admires that, but notice that the ox lives by itself.",
 "thing": "A proud beast",
-"sort": "with its horns down"
+"sort": "with its horns down",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Ur byþ anmod ond oferhyrned,",
+"felafrecne deor, feohteþ mid hornum",
+"mære morstapa; þæt is modig wuht."
+]
+}
+]
 },
 {
 "name": "Thorn",
@@ -1750,7 +2066,17 @@
 "old": "A thorn. The verse says that it is sharp, bad to take hold of, and very hard on anybody who lies down among them.",
 "now": "You can put it down. Being right about the thorn does not make it any softer.",
 "thing": "A thorn",
-"sort": "with a sharp end"
+"sort": "with a sharp end",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Ðorn byþ ðearle scearp; ðegna gehwylcum",
+"anfeng ys yfyl, ungemetum reþe",
+"manna gehwelcum, ðe him mid resteð."
+]
+}
+]
 },
 {
 "name": "Os",
@@ -1804,7 +2130,17 @@
 "old": "Perhaps a mouth. The verse says that all speech comes from it, and that it is a comfort to the wise.",
 "now": "Something needs to be said, and you know roughly what. Say the short version.",
 "thing": "The right word",
-"sort": "that wants saying out loud"
+"sort": "that wants saying out loud",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Os byþ ordfruma ælere spræce,",
+"wisdomes wraþu ond witena frofur",
+"and eorla gehwam eadnys ond tohiht."
+]
+}
+]
 },
 {
 "name": "Rad",
@@ -1842,7 +2178,17 @@
 "old": "Riding. The verse says that it is easy for somebody indoors, and takes courage on the open road.",
 "now": "Plans are comfortable. Do one real part of it today, however badly, and the rest will change shape.",
 "thing": "A bold plan",
-"sort": "that was easier indoors"
+"sort": "that was easier indoors",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Rad byþ on recyde rinca gehwylcum",
+"sefte ond swiþhwæt, ðamðe sitteþ on ufan",
+"meare mægenheardum ofer milpaþas."
+]
+}
+]
 },
 {
 "name": "Cen",
@@ -1878,7 +2224,17 @@
 "old": "A torch. The verse knows it by its pale, bright flame, burning where fine people sit indoors.",
 "now": "You have been left a light. Take it round to the corner that you have been avoiding.",
 "thing": "A light left on",
-"sort": "that shows up the corners"
+"sort": "that shows up the corners",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Cen byþ cwicera gehwam, cuþ on fyre",
+"blac ond beorhtlic, byrneþ oftust",
+"ðær hi æþelingas inne restaþ."
+]
+}
+]
 },
 {
 "name": "Gyfu",
@@ -1914,7 +2270,17 @@
 "old": "A gift. The verse says that giving is an honour to whoever gives, and all that some people have to live on.",
 "now": "Give something to somebody who cannot give it back. Then forget about it, which is the difficult half.",
 "thing": "A kindness",
-"sort": "with nothing asked for it"
+"sort": "with nothing asked for it",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Gyfu gumena byþ gleng and herenys,",
+"wraþu and wyrþscype and wræcna gehwam",
+"ar and ætwist, ðe byþ oþra leas."
+]
+}
+]
 },
 {
 "name": "Wynn",
@@ -1954,7 +2320,17 @@
 "old": "Joy. The verse gives it to people who know few troubles and have a good enough house.",
 "now": "Good enough is the interesting part. Look round for what is already good enough, and stop mending it.",
 "thing": "A contented evening",
-"sort": "that is good enough already"
+"sort": "that is good enough already",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Wenne bruceþ, ðe can weana lyt",
+"sares and sorge and him sylfa hæfþ",
+"blæd and blysse and eac byrga geniht."
+]
+}
+]
 },
 {
 "name": "Haegl",
@@ -2010,7 +2386,16 @@
 "old": "Hail. The verse calls it the whitest of corn, thrown about by the wind until it turns into water.",
 "now": "By the end of its own verse it has melted. Wait for that before you decide how bad it was.",
 "thing": "A pelting",
-"sort": "that turns to water"
+"sort": "that turns to water",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Hægl byþ hwitust corna; hwyrft hit of heofones lyfte,",
+"wealcaþ hit windes scura; weorþeþ hit to wætere syððan."
+]
+}
+]
 },
 {
 "name": "Nyd",
@@ -2046,7 +2431,16 @@
 "old": "Need. The verse says that it weighs on the heart, and that it can be a help to those who listen in time.",
 "now": "There is something useful in the weight. Ask for a hand now, while it is only heavy.",
 "thing": "A weight on the heart",
-"sort": "that has something to teach you"
+"sort": "that has something to teach you",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Nyd byþ nearu on breostan; weorþeþ hi þeah oft niþa bearnum",
+"to helpe and to hæle gehwæþre, gif hi his hlystaþ æror."
+]
+}
+]
 },
 {
 "name": "Is",
@@ -2072,7 +2466,17 @@
 "old": "Ice. The verse finds it cold, slippery and as clear as glass, a floor made by the frost and good to look at.",
 "now": "It is lovely and you could break a wrist. Do both things: look at it, and mind your feet.",
 "thing": "A pretty floor of ice",
-"sort": "that is lovely and slippery"
+"sort": "that is lovely and slippery",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Is byþ ofereald, ungemetum slidor,",
+"glisnaþ glæshluttur gimmum gelicust,",
+"flor forste geworuht, fæger ansyne."
+]
+}
+]
 },
 {
 "name": "Ger",
@@ -2120,7 +2524,17 @@
 "old": "The year, at harvest. The verse says that the earth gives its fruit to rich and poor.",
 "now": "If there is plenty, somebody dug. Find out who, and set a place for them.",
 "thing": "A harvest supper",
-"sort": "with a place for everybody"
+"sort": "with a place for everybody",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Ger byþ gumena hiht, ðonne God læteþ,",
+"halig heofones cyning, hrusan syllan",
+"beorhte bleda beornum ond ðearfum."
+]
+}
+]
 },
 {
 "name": "Eoh",
@@ -2166,7 +2580,17 @@
 "old": "The yew. The verse has a rough tree, held fast by its roots, that keeps the fire going and is a pleasure to have on your land.",
 "now": "Something plain and steady is holding this up. It may well be you. Thank it, or have a rest.",
 "thing": "A rough old tree",
-"sort": "that is sound all the way through"
+"sort": "that is sound all the way through",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Eoh byþ utan unsmeþe treow,",
+"heard hrusan fæst, hyrde fyres,",
+"wyrtrumun underwreþyd, wyn on eþle."
+]
+}
+]
 },
 {
 "name": "Peorth",
@@ -2230,7 +2654,17 @@
 "old": "Nobody knows. The verse only says that it is play and laughter, where fighting men sit happily together.",
 "now": "You have been handed a game without the rules. Play anyway, with whoever is at the table.",
 "thing": "A game",
-"sort": "that nobody has told you the rules of"
+"sort": "that nobody has told you the rules of",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Peorð byþ symble plega and hlehter",
+"wlancum [on middum], ðar wigan sittaþ",
+"on beorsele bliþe ætsomne."
+]
+}
+]
 },
 {
 "name": "Eolhx",
@@ -2271,7 +2705,18 @@
 "now": "It is only defending a marsh. If you leave it alone, it will leave you alone.",
 "misused": true,
 "thing": "A clump of sedge",
-"sort": "that cuts if you grab it"
+"sort": "that cuts if you grab it",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Eolh-secg eard hæfþ oftust on fenne",
+"wexeð on wature, wundaþ grimme,",
+"blode breneð beorna gehwylcne",
+"ðe him ænigne onfeng gedeþ."
+]
+}
+]
 },
 {
 "name": "Sigel",
@@ -2306,7 +2751,17 @@
 "now": "Hope is good for keeping you going, and no use for steering. Keep a hand on the tiller.",
 "misused": true,
 "thing": "A sight of land",
-"sort": "with hope in it"
+"sort": "with hope in it",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Sigel semannum symble biþ on hihte,",
+"ðonne hi hine feriaþ ofer fisces beþ,",
+"oþ hi brimhengest bringeþ to lande."
+]
+}
+]
 },
 {
 "name": "Tir",
@@ -2347,7 +2802,17 @@
 "now": "Find the one thing here that has not moved. Judge the rest from there.",
 "misused": true,
 "thing": "A steady star",
-"sort": "that does not move"
+"sort": "that does not move",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Tir biþ tacna sum, healdeð trywa wel",
+"wiþ æþelingas; a biþ on færylde",
+"ofer nihta genipu, næfre swiceþ."
+]
+}
+]
 },
 {
 "name": "Beorc",
@@ -2389,7 +2854,18 @@
 "old": "It is called a birch, but the verse says that it has no fruit and grows from shoots, which sounds more like a poplar.",
 "now": "You are doing well in a way that nobody has a prize for. Keep growing from the root.",
 "thing": "A shoot from the root",
-"sort": "that needs no prize"
+"sort": "that needs no prize",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Beorc byþ bleda leas, bereþ efne swa ðeah",
+"tanas butan tudder, biþ on telgum wlitig,",
+"heah on helme hrysted fægere,",
+"geloden leafum, lyfte getenge."
+]
+}
+]
 },
 {
 "name": "Eh",
@@ -2427,7 +2903,18 @@
 "old": "A horse. The verse says that princes love it, rich men talk about it, and it is always a comfort to the restless.",
 "now": "If you are restless, go somewhere. It does not have to be far, and you do not have to discuss it first.",
 "thing": "A restless horse",
-"sort": "that would rather be outdoors"
+"sort": "that would rather be outdoors",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Eh byþ for eorlum æþelinga wyn,",
+"hors hofum wlanc, ðær him hæleþ ymb[e]",
+"welege on wicgum wrixlaþ spræce",
+"and biþ unstyllum æfre frofur."
+]
+}
+]
 },
 {
 "name": "Mann",
@@ -2471,7 +2958,18 @@
 "old": "A person. The verse says that a cheerful one is dear to the family, and that everybody lets somebody down in the end.",
 "now": "Somebody has let you down, or it is the other way about. Neither is unusual. Begin with a kind word.",
 "thing": "A dear friend",
-"sort": "with a let-down in it somewhere"
+"sort": "with a let-down in it somewhere",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Man byþ on myrgþe his magan leof:",
+"sceal þeah anra gehwylc oðrum swican,",
+"forðum drihten wyle dome sine",
+"þæt earme flæsc eorþan betæcan."
+]
+}
+]
 },
 {
 "name": "Lagu",
@@ -2507,7 +3005,18 @@
 "old": "The sea. The verse says that it seems endless if you are in a boat that rocks, and the boat will not answer its bridle.",
 "now": "You do not have to like it. Look at the horizon, hold on to something, and keep going.",
 "thing": "A rough crossing",
-"sort": "that will not answer the bridle"
+"sort": "that will not answer the bridle",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Lagu byþ leodum langsum geþuht,",
+"gif hi sculun neþan on nacan tealtum",
+"and hi sæyþa swyþe bregaþ",
+"and se brimhengest bridles ne gym[eð]."
+]
+}
+]
 },
 {
 "name": "Ing",
@@ -2551,7 +3060,18 @@
 "old": "Ing, a hero. The verse says that the East Danes saw him first, and that he went away over the waves with his wagon running after him.",
 "now": "Know when a thing is finished. Then go, and take your wagon with you.",
 "thing": "A wave goodbye",
-"sort": "that goes off with its wagon behind it"
+"sort": "that goes off with its wagon behind it",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Ing wæs ærest mid East-Denum",
+"gesewen secgun, oþ he siððan est",
+"ofer wæg gewat; wæn æfter ran;",
+"ðus Heardingas ðone hæle nemdun."
+]
+}
+]
 },
 {
 "name": "Ethel",
@@ -2590,7 +3110,17 @@
 "now": "A home is made of who can come in. Ask one more person round.",
 "misused": true,
 "thing": "A home",
-"sort": "with the kettle on"
+"sort": "with the kettle on",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Eþel byþ oferleof æghwylcum men,",
+"gif he mot ðær rihtes and gerysena on",
+"brucan on bolde bleadum oftast."
+]
+}
+]
 },
 {
 "name": "Daeg",
@@ -2628,7 +3158,17 @@
 "old": "Day. The verse says that it is a joy and a hope to rich and poor, and useful to all of them.",
 "now": "It is the same day for everybody, and you have some of it left. Spend a piece of it outside.",
 "thing": "An everyday sort of day",
-"sort": "that is the same for everybody"
+"sort": "that is the same for everybody",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Dæg byþ drihtnes sond, deore mannum,",
+"mære metodes leoht, myrgþ and tohiht",
+"eadgum and earmum, eallum brice."
+]
+}
+]
 },
 {
 "name": "Ac",
@@ -2678,7 +3218,18 @@
 "old": "The oak. The verse says that it feeds the pigs on land, and that the sea finds out how good its timber is.",
 "now": "You are more use than you think, in more than one place. Try it on the water.",
 "thing": "An oak",
-"sort": "that is useful in more places than one"
+"sort": "that is useful in more places than one",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Ac byþ on eorþan elda bearnum",
+"flæsces fodor, fereþ gelome",
+"ofer ganotes bæþ; garsecg fandaþ",
+"hwæþer ac hæbbe æþele treowe."
+]
+}
+]
 },
 {
 "name": "Aesc",
@@ -2724,7 +3275,17 @@
 "old": "The ash. The verse says that it is very tall, dear to people, and stands firm though many attack it.",
 "now": "You are standing firm, and that is fine. Check now and then that somebody is still pushing.",
 "thing": "A stubborn friend",
-"sort": "that will not be pushed"
+"sort": "that will not be pushed",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Æsc biþ oferheah, eldum dyre",
+"stiþ on staþule, stede rihte hylt,",
+"ðeah him feohtan on firas monige."
+]
+}
+]
 },
 {
 "name": "Yr",
@@ -2768,7 +3329,17 @@
 "old": "Perhaps a bow. The verse only says that it is a joy to princes, looks well on a horse and is good to have on a journey.",
 "now": "You own something good that you are keeping for best. This is best. Use it.",
 "thing": "Your best thing",
-"sort": "that you have been saving for best"
+"sort": "that you have been saving for best",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Yr byþ æþelinga and eorla gehwæs",
+"wyn and wyrþmynd, byþ on wicge fæger,",
+"fæstlic on færelde, fyrdgeatewa sum."
+]
+}
+]
 },
 {
 "name": "Ior",
@@ -2814,7 +3385,17 @@
 "old": "Perhaps a beaver, or an eel. The verse calls it a river fish that eats on land and lives happily with water all round it.",
 "now": "It never made up its mind, and it is happy. You can be two things for a while.",
 "thing": "A happy muddle",
-"sort": "that cannot decide what it is"
+"sort": "that cannot decide what it is",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Iar byþ eafix and ðeah a bruceþ",
+"fodres on foldan, hafaþ fægerne eard",
+"wætre beworpen, ðær he wynnum leofaþ."
+]
+}
+]
 },
 {
 "name": "Ear",
@@ -2862,7 +3443,19 @@
 "old": "Perhaps the earth, or the grave. It is the last verse, and it is about how everything ends.",
 "now": "Something is over, and it may have been over for a while. Put it down gently, and let there be a gap before the next thing.",
 "thing": "An ending",
-"sort": "that can be put down now"
+"sort": "that can be put down now",
+"verses": [
+{
+"tongue": "Old English",
+"lines": [
+"Ear byþ egle eorla gehwylcun,",
+"ðonn[e] fæstlice flæsc onginneþ,",
+"hraw colian, hrusan ceosan",
+"blac to gebeddan; bleda gedreosaþ,",
+"wynna gewitaþ, wera geswicaþ."
+]
+}
+]
 }
 ]
 }

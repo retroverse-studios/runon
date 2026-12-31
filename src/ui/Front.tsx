@@ -4,9 +4,9 @@ import { ASKED } from '../core/shelf';
 import { Piece } from './Piece';
 
 export type Way = { bag: number; few: boolean };
-const NOTES = ['The oldest row. Its names had to be worked out backwards.', 'The row the Vikings used. Its two poems are short and gloomy.', 'The row from England. Its poem has a verse for each, and one may be a beaver.'];
+export const NOTES = ['The oldest row. Its names had to be worked out backwards.', 'The row the Vikings used. Its two poems are short and gloomy.', 'The row from England. Its poem has a verse for each, and one may be a beaver.'];
 /** For the pictures of the bags: a few from each row, and none of the ones on the care list. */
-const SHOWN = [[4, 18, 11], [25, 27, 36], [50, 51, 67]];
+export const SHOWN = [[4, 18, 11], [25, 27, 36], [50, 51, 67]];
 
 export function Front({ question, ask, begin, shelf }: { question: string; ask: (q: string) => void; begin: (w: Way) => void; shelf: React.ReactNode }) {
   const [bag, setBag] = useState(0);
@@ -25,7 +25,7 @@ export function Front({ question, ask, begin, shelf }: { question: string; ask: 
             ))}
           </fieldset>
           <p className="small note">{NOTES[bag]}</p>
-          <p className="ways"><button className="go">Tip out the whole bag</button> <button type="button" className="plain" onClick={() => begin({ bag, few: true })}>Take only three</button></p>
+          <p className="ways"><button className="go">Tip out the whole bag</button> <button type="button" className="plain" onClick={() => begin({ bag, few: true })}>Take only three</button> <a className="plain" href="#own">Use my own stones</a></p>
         </form>
       </section>
       <section className="how">

@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import type { Film, Stone } from '../core/cast';
 import type { Reading } from '../core/link';
-import { BAGS, bagOf, low, placeOf, rune } from '../core/runes';
+import { BAGS, bagOf, low, placeOf, rune, slug } from '../core/runes';
 import { tell } from '../core/tell';
 import { Blanket, SPOTS } from './Blanket';
 import { Piece } from './Piece';
 
-export const laid = (r: Reading): Stone[] => ('hand' in r ? r.hand.map((n, i) => ({ n, x: SPOTS[i]!, y: 0, up: true })) : r.cast.stones);
+export const laid = (r: Reading): Stone[] => ('hand' in r ? r.hand.map((n, i) => ({ n, x: SPOTS[i]!, y: 0, up: true })) : r.cast.stones.filter((s) => !s.off));
 
 /** One stone, with its name and its place in its row always beside it. */
 export function About({ n }: { n: number }) {
@@ -15,6 +15,7 @@ export function About({ n }: { n: number }) {
     <div className="about"><Piece n={n} /><div>
       <h3>{r.name} <small>{r.letter}, {placeOf(n)} of {BAGS[bagOf(n)]!.count}: {low(r.means)}</small></h3>
       <p>{r.old}</p><p>{r.now}</p>
+      <p><a href={'#rune-' + slug(n)}>More about {r.name}</a></p>
       {r.misused && <p className="small">Hate groups have used this shape as a badge. Here it is a letter with a name.</p>}
     </div></div>
   );
@@ -46,7 +47,7 @@ export function Told({ head, reading, film, question, again, children }: {
             </button></li>
           ))}
         </ol>
-        {told.down.length > 0 && <p>{told.down.length === 1 ? 'One' : told.down.length} landed face down. {told.down.length === 1 ? 'It is' : 'They are'} not for today. <button className="plain" aria-pressed={peek} onClick={() => setPeek(!peek)}>{peek ? 'Turn them back' : 'Turn them over anyway'}</button></p>}
+        {told.down.length > 0 && <p>{told.down.length === 1 ? 'One' : told.down.length} landed face down. {told.down.length === 1 ? 'It is' : 'They are'} not for today. {told.seen > 0 && <button className="plain" aria-pressed={peek} onClick={() => setPeek(!peek)}>{peek ? 'Turn them back' : 'Turn them over anyway'}</button>}</p>}
         <p className="small">Say the lines one after another, as if they were about your question, and change any word that is wrong. The {made === 'stone' ? 'stones do' : made + ' does'} not mind.</p>
         {children}
         <p className="after"><button className="plain" onClick={copy}>Copy a link to this</button> <button className="plain" onClick={again}>Ask something else</button> <span role="status">{copied}</span></p>

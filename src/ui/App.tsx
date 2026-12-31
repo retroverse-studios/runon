@@ -2,12 +2,14 @@ import { useEffect, useRef, useState } from 'react';
 import { tip, type Film } from '../core/cast';
 import { draw } from '../core/dice';
 import { link, unlink, type Reading } from '../core/link';
-import { BAGS } from '../core/runes';
+import { BAGS, bySlug, rune } from '../core/runes';
 import { put, read as shelf, type Saved } from '../core/shelf';
 import { title } from '../core/tell';
 import { Blanket, drop, Sack } from './Blanket';
 import { Front, type Way } from './Front';
 import { Keep } from './Keep';
+import { Own } from './Own';
+import { All, One } from './Runes';
 import { Shelf } from './Shelf';
 import { Told } from './Told';
 
@@ -16,12 +18,15 @@ const CODE = 'https://github.com/retroverse-studios/runon', TITLE = document.tit
 type Draft = { id: string | null; asked: string; note: string };
 /** A reading on the blanket. Its code is made once, because a link is scrambled afresh each time. */
 type Open = { reading: Reading; code: string; film: Film | null };
+/** A page that is not a reading: a rune's number, or one of the two others. */
+type Place = 'runes' | 'own' | number | null;
+const placeFor = (t: string): Place => { if (t === 'runes' || t === 'own') return t; const n = t.startsWith('rune-') ? bySlug(t.slice(5)) : -1; return n < 0 ? null : n; };
 /** A browser may refuse to say what it has stored. */
 const stored = (): Saved[] => { try { return shelf(localStorage); } catch { return []; } };
 
 export function App() {
   const [way, setWay] = useState<Way | null>(null), [open, setOpen] = useState<Open | null>(null), [question, ask] = useState(''), [list, setList] = useState(stored);
-  const [kept, setKept] = useState<Saved | null>(null), [note, setNote] = useState(''), [said, say] = useState(''), [leaving, setLeaving] = useState(false), [trouble, setTrouble] = useState('');
+  const [kept, setKept] = useState<Saved | null>(null), [note, setNote] = useState(''), [said, say] = useState(''), [leaving, setLeaving] = useState(false), [trouble, setTrouble] = useState(''), [place, setPlace] = useState<Place>(() => placeFor(location.hash.slice(1)));
   const top = useRef<HTMLHeadingElement>(null);
 
   const clear = () => { setOpen(null); setWay(null); ask(''); setKept(null); setNote(''); say(''); setLeaving(false); setTrouble(''); };
@@ -29,7 +34,7 @@ export function App() {
   // A link with a reading in it, from the cartridge or from a friend, or one that was saved here.
   useEffect(() => {
     const go = () => {
-      const code = location.hash.slice(1), reading = unlink(code);
+      const code = location.hash.slice(1), to = placeFor(code), reading = unlink(code); setPlace(to); if (to !== null) { clear(); return; }
       if (!reading) { clear(); if (code) setTrouble('That link does not hold a reading this page knows. Part of it may be missing.'); return; }
       const had = history.state as Draft | null;
       lay(reading, code, stored().find((r) => (had ? r.id === had.id : r.code === code)) ?? null);
@@ -45,16 +50,19 @@ export function App() {
     return () => clearTimeout(t);
   }, [open, kept, question, note]);
   const film = open?.film;
-  useEffect(() => { if (!film) { if (way || open) top.current?.focus({ preventScroll: true }); scrollTo({ top: 0, behavior: 'instant' }); } }, [way, open?.code]);
-  useEffect(() => { document.title = open ? `${title(open.reading)}: RUNON` : TITLE; }, [open]);
+  useEffect(() => { if (!film) { if (way || open || place !== null) top.current?.focus({ preventScroll: true }); scrollTo({ top: 0, behavior: 'instant' }); } }, [way, open?.code, place]);
+  useEffect(() => { document.title = typeof place === 'number' ? `${rune(place).name}: RUNON` : place ? `${place === 'own' ? 'Your own stones' : 'The 69 runes'}: RUNON` : open ? `${title(open.reading)}: RUNON` : TITLE; }, [open, place]);
 
+  const show = (reading: Reading, film: Film | null) => {
+    const code = link(reading);
+    history.pushState({ id: null, asked: question, note: '' } satisfies Draft, '', '#' + code);
+    setPlace(null); setOpen({ reading, code, film });
+  };
   const pour = () => {
     const { bag, few } = way!, b = BAGS[bag]!, film = few ? drop(draw(b.count, 3).map((i) => b.first + i), bag) : tip(bag);
-    const reading: Reading = few ? { hand: film.cast.stones.map((s) => s.n) } : { cast: film.cast }, code = link(reading);
-    history.pushState({ id: null, asked: question, note: '' } satisfies Draft, '', '#' + code);
-    setOpen({ reading, code, film });
+    show(few ? { hand: film.cast.stones.map((s) => s.n) } : { cast: film.cast }, film);
   };
-  const leave = () => { if (location.hash) history.pushState(null, '', location.pathname + location.search); clear(); };
+  const leave = () => { if (location.hash) history.pushState(null, '', location.pathname + location.search); setPlace(null); clear(); };
   // Going on to another question does not drop a note without asking.
   const loose = note.trim() !== (kept?.note ?? '') || (kept !== null && question.trim() !== kept.asked);
   const again = () => { if (open && loose) setLeaving(true); else leave(); };
@@ -70,12 +78,13 @@ export function App() {
     <>
       <header className="bar">
         <button className="brand" onClick={again}>RUNON</button>
-        {!way && !open && list.length > 0 && <button className="plain" onClick={() => document.getElementById('readings')?.scrollIntoView()}>Your readings ({list.length})</button>}
+        {!way && !open && place === null && list.length > 0 && <button className="plain" onClick={() => document.getElementById('readings')?.scrollIntoView()}>Your readings ({list.length})</button>}
+        <a href="#runes" aria-current={place === 'runes' ? 'page' : undefined}>The 69 runes</a>
         <a href="https://runon-2600.retroverse.studio/">The Atari version</a>
       </header>
       <main>
         {trouble && <p className="trouble" role="alert">{trouble}</p>}
-        {open ? (
+        {place === 'runes' ? <All head={top} /> : typeof place === 'number' ? <One key={place} n={place} head={top} /> : place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(r) => show(r, null)} /> : open ? (
             <Told key={open.code} head={top} {...open} question={question} again={again}>
               <Keep question={question} ask={(q) => { ask(q); typed(); }} note={note} write={(n) => { setNote(n); typed(); }} saved={kept !== null} changed={loose} said={said} leaving={leaving} save={save} leave={leave} />
             </Told>
