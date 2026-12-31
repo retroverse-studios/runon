@@ -17,8 +17,9 @@ async function visit(name, w, h, few) {
   const mouse = (type, x, y) => send('Input.dispatchMouseEvent', { type, x, y, button: 'left', clickCount: 1 });
   const fits = async (what) => ok(await ev('document.documentElement.scrollWidth') <= w, `${name}: ${what} is not wider than the window`);
   await send('Runtime.enable'); await send('Page.enable'); await send('Network.enable'); await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 700 });
-  await send('Page.navigate', { url: site }); await nap(1500); await ev('document.querySelectorAll("img").forEach(i=>i.loading="eager")'); await nap(600); await shot('1front', true); await fits('the front');
-  ok(await ev('[...document.images].every(i=>i.complete&&i.naturalWidth)'), `${name}: every picture loads`);
+  await send('Page.navigate', { url: site }); await nap(1500); await ev('document.querySelectorAll("img").forEach(i=>i.loading="eager")');
+  const all = '[...document.images].every(i=>i.complete&&i.naturalWidth)', from = Date.now(); while (!(await ev(all)) && Date.now() - from < 12000) await nap(200); console.log(`     ${name}: the pictures took ${((Date.now() - from) / 1000 + 1.5).toFixed(1)} s`); await shot('1front', true); await fits('the front');
+  ok(await ev(all), `${name}: every picture loads`);
   await ev(few ? '[...document.querySelectorAll("button")].find(b=>/only three/.test(b.textContent)).click()' : 'document.querySelectorAll(".bag input")[2].click(),document.querySelector(".go").click()'); await nap(500);
   const [x, y] = await ev('(()=>{const r=document.querySelector(".sack").getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]})()');
   await mouse('mousePressed', x, y); await nap(500); await shot('2shake'); await ev('window.beats=[];(function b(t){window.beats.push(t);if(window.beats.length<900)requestAnimationFrame(b)})(performance.now())'); await mouse('mouseReleased', x, y); await nap(few ? 700 : 1250); await shot('3fall'); await nap(3300); await shot('4rest', true); await fits('the reading');
