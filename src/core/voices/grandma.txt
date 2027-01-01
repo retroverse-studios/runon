@@ -1,0 +1,38 @@
+wealth: You've more put by than you think, dear. | Money makes families silly. You remember the clock. | Give a little to somebody who won't expect it.
+ox: You're full of beans today! | Not in the kitchen, dear. Not with the good plates. | Go and do the heavy job. I'll hold the door.
+drizzle: It's only a bit of wet, love. | You've left your washing out. | Get it in, and then we'll have a good moan.
+giant: There's a great big thing in your way, isn't there? | You would go and poke it. | Go round, dear. It's not worth the shoe leather.
+thorn: That's sharp, love. Get up off it. | You only picked it up because I said not to. | Put it down. Now let me see your hand.
+message: Somebody's trying to tell you something, dear. | You're talking over them. You get that from my side. | Hush and listen. Then say something nice.
+rivermouth: You're all ready to go, and I'm not going to cry. | You've packed that bag three times. | Off you go, dear. Here's a sandwich for the boat.
+ride: You're half way, love. That's the worst bit done. | Somebody else is doing the carrying, and they look tired. | Get down and walk a while. It'll do you good.
+sore: Oh, that looks sore. | It won't get better if you pick at it. | Tell me where it hurts. Then we'll put a plaster on.
+torch: I left the light on for you. I always do. | It doesn't reach the back shed. | Take it out there, dear, and see what it is.
+gift: Somebody gave you something nice. Did you write and thank them? | We don't keep score in this family. Well, Jean does. | Give something away, and don't tell anybody. Not even me.
+joy: You look happy, dear. It suits you. | You're waiting for something to go wrong. Silly. | Have your cake now. I'll do the dishes.
+hail: It's all coming down at once, isn't it? | No use shouting at it. I've tried. | Come indoors. It'll have stopped by the time there's tea.
+need: We're a bit short this week. We've managed on less. | Do you need it, love, or did you see it in a window? | Look in my button drawer. And ask if you're stuck.
+ice: Nothing's happening, dear. Put your feet up. | That's not as solid as it looks. Remember the pond. | Wait a bit. Or hold my arm and go slowly.
+harvest: Look at that! It's all come up! | You can't hurry a turnip, dear. Your uncle tried. | Do what wants doing, and we'll have everybody round.
+yew: You're tougher than you look. You were a tough baby. | You've been sat in that chair since Easter. | Bend a bit, love. It's the stiff ones that snap.
+unknown: Nobody knows what this one means, dear. Isn't that nice? | They'll all tell you they do. | Just say you don't know. I do it all the time.
+elk: You heard something, didn't you? | It was only the cat. | Have a little look first, before you go waking everybody.
+sedge: That's not grass, dear. Come away. | It'll cut you, and then there'll be tears. | Leave it where it is. It's not hurting anybody.
+sun: What a lovely clear day. You can see for miles. | I can see that shirt needs an iron, too. | Do the hard bit now, before tea.
+promise: You promised, dear. I'm proud of that. | It's costing you. I can see it is. | Keep it if you can. If you can't, go and say so, and take a cake.
+star: There's one thing that's never changed, and you know what it is. | You've been looking at all the fancy ones. | Pick the steady one, love. I did.
+birch: Oh, look, it's come up! Tiny little thing. | If you dig it up again I shall be cross. | Give it a drink and leave it be.
+horse: You two do get along. I always said so. | Only one of you has looked at the map, dear. | Have a talk about it. And say thank you.
+person: They're only people, love. They all had mothers. | They can't guess. You have to tell them. | Go round and see them. Take some scones.
+water: You're in deeper than you told me. | You're wearing yourself out, splashing like that. | Lie back and float, dear. That's how I taught you.
+seed: It's still growing, love. Not a peep now. | You've told the whole street. I only told three people. | Finish it first. Then we'll have a party.
+leaving: Off they went, waving all the way. | They've left their gloves. They always do. | Say goodbye while it's still nice, dear.
+home: This is your home. I know all your jokes, and I still laugh. | It's no good with the door shut. It gets stuffy. | Prop it open. I'll put the kettle on.
+day: Good morning, dear! | Yes, I saw the kitchen. It'll keep. | It's a new day. Have some breakfast and start again.
+oak: You can turn your hand to anything, you can. | You stopped at the first thing you were good at. | Try the other one, dear. I'll watch.
+ash: You do stand up for yourself. You got that from me. | They're not all being nasty, love. | Stay where you are, and offer them a cup of tea.
+bow: You've got a lovely one of those, in tissue paper. | You're saving it for best. I've got a whole cupboard like that. | Get it out, dear. This is best.
+muddle: Is it a fish or a beaver? It's happy, that's what it is. | People do like you to be one thing. | You be both, love. I've knitted for stranger.
+ending: It's finished, dear. It was lovely while it was. | You're still holding its coat. | Put it down, and have a nice sit before the next thing.
+pair: These two are sat together, dear: {pair}.
+gap: There's nobody sat {where}. Who were you hoping would come?

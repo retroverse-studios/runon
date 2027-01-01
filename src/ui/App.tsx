@@ -5,6 +5,7 @@ import { link, unlink, type Reading } from '../core/link';
 import { BAGS, bySlug, rune } from '../core/runes';
 import { put, read as shelf, type Saved } from '../core/shelf';
 import { title } from '../core/tell';
+import { voiced, type Voice } from '../core/voices';
 import { Blanket, drop, Sack } from './Blanket';
 import { Front, type Way } from './Front';
 import { Keep } from './Keep';
@@ -15,7 +16,7 @@ import { Told } from './Told';
 
 /** The coast is a lot to send to somebody who may never look at the map. */
 const Finds = lazy(() => import('./Finds'));
-const CODE = 'https://github.com/retroverse-studios/runon', TITLE = document.title;
+const CODE = 'https://github.com/retroverse-studios/runon', TITLE = document.title, VOICE = 'runon-voice';
 /** What is written and not saved. The browser keeps it with this page of its history. */
 type Draft = { id: string | null; asked: string; note: string };
 /** A reading on the blanket. Its code is made once, because a link is scrambled afresh each time. */
@@ -26,7 +27,11 @@ const placeFor = (t: string): Place => { if (t === 'runes' || t === 'own' || t =
 /** A browser may refuse to say what it has stored. */
 const stored = (): Saved[] => { try { return shelf(localStorage); } catch { return []; } };
 
+/** Who told the last one. */
+const teller = (): Voice => { try { const v = localStorage.getItem(VOICE); return voiced(v) ? v : 'house'; } catch { return 'house'; } };
+
 export function App() {
+  const [voice, setVoice] = useState(teller);
   const [way, setWay] = useState<Way | null>(null), [open, setOpen] = useState<Open | null>(null), [question, ask] = useState(''), [list, setList] = useState(stored);
   const [kept, setKept] = useState<Saved | null>(null), [note, setNote] = useState(''), [said, say] = useState(''), [leaving, setLeaving] = useState(false), [trouble, setTrouble] = useState(''), [place, setPlace] = useState<Place>(() => placeFor(location.hash.slice(1)));
   const top = useRef<HTMLHeadingElement>(null);
@@ -88,7 +93,7 @@ export function App() {
       <main>
         {trouble && <p className="trouble" role="alert">{trouble}</p>}
         {place === 'runes' ? <All head={top} /> : typeof place === 'number' ? <One key={place} n={place} head={top} /> : place === 'map' ? <Suspense fallback={<p className="page">Unrolling the map.</p>}><Finds head={top} /></Suspense> : place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(r) => show(r, null)} /> : open ? (
-            <Told key={open.code} head={top} {...open} question={question} again={again}>
+            <Told key={open.code} head={top} {...open} question={question} again={again} voice={voice} onVoice={(v) => { setVoice(v); try { localStorage.setItem(VOICE, v); } catch { /* then it is for this visit only */ } }}>
               <Keep question={question} ask={(q) => { ask(q); typed(); }} note={note} write={(n) => { setNote(n); typed(); }} saved={kept !== null} changed={loose} said={said} leaving={leaving} save={save} leave={leave} />
             </Told>
         ) : way ? (

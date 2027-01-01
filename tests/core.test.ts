@@ -6,6 +6,7 @@ import { link, unlink } from '../src/core/link';
 import { BAGS, bagOf, bySlug, kin, kinned, rune, RUNES, slug } from '../src/core/runes';
 import { merge, pack, put, read, type Box } from '../src/core/shelf';
 import { gap, tell, title, together, upward } from '../src/core/tell';
+import { MEANINGS, parse, voiced, VOICES, type Voice } from '../src/core/voices';
 
 /** Dice that fall the same way every time, for the tests. */
 const loaded = (seed: number) => () => { seed = (seed + 0x6d2b79f5) >>> 0; let t = Math.imul(seed ^ (seed >>> 15), seed | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return (t ^ (t >>> 14)) >>> 0; };
@@ -63,6 +64,22 @@ describe('a reading', () => {
   }));
   it('copes when they all fall face down', () => { const cast = throws(0, 1)[0]!; cast.stones.forEach((s) => { s.up = false; }); expect(tell({ cast })).toMatchObject({ parts: [], up: 0 }); expect(title({ cast })).toBe('All face down, from the Elder Futhark'); });
   it('says a plain sentence for any two stones', () => BAGS.forEach((b) => { for (let i = b.first; i < b.first + b.count; i++) for (let j = b.first; j < b.first + b.count; j++) if (i !== j) expect(`${rune(i).thing} ${rune(j).sort}.`).toMatch(/^[A-Z][a-z' -]+ (that|with) [a-z' -]+\.$/); expect(bagOf(b.first)).toBe(BAGS.indexOf(b)); }));
+});
+
+describe('the voices', () => {
+  const who = (Object.keys(VOICES) as Voice[]).filter((v) => v !== 'house'), files = import.meta.glob<string>('../src/core/voices/*.txt', { query: '?raw', import: 'default', eager: true });
+  it('know what every rune stands for, and no two in a bag stand for the same', () => { const all = Object.values(MEANINGS).flat(); expect([...all].sort((a, b) => a - b)).toEqual(RUNES.map((_, n) => n)); for (const k of Object.values(MEANINGS)) expect(new Set(k.map(bagOf)).size).toBe(k.length); });
+  it('have three lines for every meaning, and no two lines the same', () => {
+    expect(Object.keys(files)).toHaveLength(who.length);
+    for (const v of who) {
+      const p = parse(files[`../src/core/voices/${v}.txt`]!), all = Object.values(p).flat(); expect(Object.keys(p), v).toEqual([...Object.keys(MEANINGS), 'pair', 'gap']);
+      for (const k of Object.keys(MEANINGS)) expect(p[k], `${v}, ${k}`).toHaveLength(3);
+      expect(new Set(all).size, v).toBe(110); for (const l of all) { expect(l.length, l).toBeLessThan(90); expect(l).toMatch(/^['A-Z"].*[.!?"]$/); expect(l).not.toMatch(/[\u2013\u2014|]/); } expect(p['gap']![0]).toContain('{where}');
+    }
+  });
+  it('tell the same stones in the same places', () => BAGS.forEach((_, b) => throws(b, 40).forEach((cast) => { const a = tell({ cast }); for (const v of who) { const t = tell({ cast }, v); expect(t.parts.map(({ name, at, why }) => ({ name, at, why }))).toEqual(a.parts.map(({ name, at, why }) => ({ name, at, why }))); for (const p of t.parts) { expect(p.says).toBeTruthy(); expect(p.says).not.toMatch(/[{}]|undefined/); } } })));
+  it('have a straight one that names the two together', () => { const t = throws(0, 20).map((cast) => tell({ cast }, 'straight')).find((t) => t.parts.length === 6)!; expect(t.parts[3]!.says).toBe(`Read these two together: ${t.parts[3]!.at.map((n) => `${rune(n).name} (${/^(Ing|Tyr)/.test(rune(n).means) ? rune(n).means : rune(n).means[0]!.toLowerCase() + rune(n).means.slice(1)})`).join(' and ')}.`); });
+  it('are only these', () => { expect(voiced('pirate')).toBe(true); for (const v of ['', 'toString', null, 3]) expect(voiced(v)).toBe(false); });
 });
 
 describe('the shelf', () => {

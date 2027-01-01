@@ -1,0 +1,38 @@
+wealth: The figures are better than anybody is telling you. | Money has a way of leaving the country. Or the kitchen. | Spend some on a person who cannot vote for you.
+ox: You have real energy. I can feel it from here. | It has just come through the wall of the committee room. | Take on the big one first. I will hold your jacket.
+drizzle: There is some light rain. We are monitoring it. | You left the leaflets out in it. | Rescue the leaflets, and then blame the other side.
+giant: There is an enormous thing in the way, and it will not comment. | You called it names at a rally. | Go round it. We can say that was the plan.
+thorn: It is a prickly issue, and you are sitting on it. | You grasped it for the cameras. | Let go. Then hold the press conference.
+message: The people are trying to tell you something. | You are waiting for your turn to speak. I know that face. | Listen to the end. Then say one thing, and mean it.
+rivermouth: We stand at the mouth of opportunity. It is a river mouth. | The ship is ready. You are still choosing a slogan. | Go with the tide. I often do.
+ride: We are on a journey. I do like saying that. | The horse is doing the delivery. You are doing the waving. | Get down, walk a mile, and thank the horse by name.
+sore: This is a sensitive area. | You keep bringing it up at meetings. | Tell one person you trust. Then no further questions.
+torch: Somebody has kept a light on for you. I would like to thank them. | It does not reach every corner of the country. | Take it to the corner nobody visits.
+gift: You were given something. It should be declared. | If it comes with a favour attached, it is not a gift. I checked. | Give one away, and do not send a photographer.
+joy: Things are going well, and I am prepared to take the blame. | You are waiting for the scandal. | Enjoy it today. We can look into it tomorrow.
+hail: We are facing a number of falling challenges. | You promised to stop the hail. Nobody can stop the hail. | Get everybody indoors. It passes.
+need: Budgets are tight. | You have put it down as essential. It is a second sofa. | Use what is in the drawer, and ask for support.
+ice: Nothing is moving. We are calling it stability. | The surface is thinner than our spokesman said. | Hold, or take very small steps, in flat shoes.
+harvest: That is growth. Actual growth. In a field. | You cannot pass a law to hurry a turnip. I did try. | Do this year's job, and have everybody to supper.
+yew: Solid, dependable, and here since before the boundary changes. | You have not moved on this in nine hundred years. | Show a little flexibility. It polls well.
+unknown: Nobody knows what this means, and I want to be honest about that. | Every other candidate says they know. | Say "I do not know." I hear it is very popular.
+elk: You are alert to people's concerns. | That noise was a door. It was not a movement. | Get the facts before you run from the building.
+sedge: It looks like grass roots. It is not. | It cuts. I do not mean spending. | Leave it alone. It has its own constituency.
+sun: Total transparency. You can see everything. | And everybody can see you. Do straighten up. | Do the difficult part while people are in a good mood.
+promise: You made a promise. In writing. I have seen the mug. | It will cost you. They do, if you keep them. | Keep it, or stand up and say that you cannot.
+star: One principle has not moved. I am as surprised as you are. | You have been following the polls. | Pick it, and stick to it. I will watch with interest.
+birch: A small green shoot. I will be there on Tuesday to point at it. | You keep digging it up for visitors. | Water it, and cancel the visit.
+horse: A genuine partnership, and I do not say that lightly. I say it weekly. | One of you has the map. Neither has mentioned it. | Agree on a direction, and share the credit.
+person: It is about people. It says so on my leaflet. | You thought they knew what you meant. They thought you did. | Go out and meet them. Leave the leaflets.
+water: We are in rather deeper than our statement suggested. | You are swimming against the tide so as to look strong. | Float. Consider which way the country is going.
+seed: There is something in the pipeline. It is a seed. | You have announced the flower twice. | Finish it. Then invite the cameras.
+leaving: A great figure, departing over the waves. | The entourage is still looking for its luggage. | Leave while they are asking you to stay.
+home: Home is where they have heard all my speeches. | If nobody can come in, it is not a home. It is a headquarters. | Open the door, and put the kettle on.
+day: It is a new day. I have said so before, and I was right. | The mess was inherited from last night. | Begin again. No need for a ribbon.
+oak: Solid oak. It does everything, and it never asks for a statue. | You stopped at the acorn, and called it delivery. | Launch it. See if it floats.
+ash: You are standing firm. Very tall. Very firm. | Not everybody with a question is the opposition. | Hold your ground, and offer them tea.
+bow: You have a first-class asset there. | It is being kept for an official visit. | Consider me the visit. Use it.
+muddle: It is a fish, and it is also not a fish. I respect that position. | People would like a yes or a no. | Be both. I have managed it for years.
+ending: That term has come to an end. | You are still in the building. | Hand back the keys, and take a proper holiday.
+pair: These two have formed a coalition: {pair}.
+gap: We have no representation {where}. Who had you hoped to see elected?

@@ -3,6 +3,7 @@ import type { Film, Stone } from '../core/cast';
 import type { Reading } from '../core/link';
 import { BAGS, bagOf, low, placeOf, rune, slug } from '../core/runes';
 import { tell } from '../core/tell';
+import { VOICES, type Voice } from '../core/voices';
 import { Blanket, SPOTS } from './Blanket';
 import { Piece } from './Piece';
 
@@ -22,10 +23,10 @@ export function About({ n }: { n: number }) {
 }
 
 /** A reading: the stones where they lie, and what they come to. */
-export function Told({ head, reading, film, question, again, children }: {
-  head: React.RefObject<HTMLHeadingElement | null>; reading: Reading; film: Film | null; question: string; again: () => void; children: React.ReactNode;
+export function Told({ head, reading, film, question, again, voice, onVoice, children }: {
+  head: React.RefObject<HTMLHeadingElement | null>; reading: Reading; film: Film | null; question: string; again: () => void; voice: Voice; onVoice: (v: Voice) => void; children: React.ReactNode;
 }) {
-  const told = tell(reading), few = 'hand' in reading, made = BAGS[told.bag]!.made;
+  const told = tell(reading, voice), few = 'hand' in reading, made = BAGS[told.bag]!.made;
   const [rest, setRest] = useState(!film), [part, setPart] = useState<number | null>(null), [chosen, choose] = useState<number | null>(null), [peek, setPeek] = useState(false), [copied, setCopied] = useState('');
   const copy = () => navigator.clipboard.writeText(location.href).then(() => setCopied('Copied.'), () => setCopied('Copy the address at the top of the browser.'));
   const lit = chosen !== null ? [chosen] : part !== null && told.parts[part]!.at.length ? told.parts[part]!.at : undefined;
@@ -36,6 +37,7 @@ export function Told({ head, reading, film, question, again, children }: {
         <div className="look" aria-live="polite">{rest && (chosen !== null ? <About n={chosen} /> : <p>Tap a stone to see what it means.</p>)}</div>
       </div>
       <div className="told" hidden={!rest}>
+        {told.up > 0 && <p className="voice"><label>Who tells it <select value={voice} onChange={(e) => onVoice(e.target.value as Voice)}>{Object.entries(VOICES).map(([v, o]) => <option key={v} value={v}>{o.label}</option>)}</select></label><span>{VOICES[voice].by}</span></p>}
         {question && <p className="question">{question}</p>}
         <h1 ref={head} tabIndex={-1}>{told.up === 0 ? 'Nothing to say' : few ? 'Your three stones' : `${told.up} landed face up`}</h1>
         {told.up === 0 && <p className="words">Every one of them fell on its face. That has a chance of about one in {(2 ** BAGS[told.bag]!.count).toLocaleString()}. Go and tell somebody.</p>}

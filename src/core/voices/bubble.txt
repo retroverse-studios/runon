@@ -1,0 +1,38 @@
+wealth: You have SO much more than you think! | Money wanders off! It's like a puppy! | Treat somebody! A little treat! With sprinkles!
+ox: You are so strong today! Look at you! | Maybe not near the nice cups though! | Big scary job FIRST! Then we dance!
+drizzle: It's just drizzle! Your hair will survive! | Ohhh, you left something out in it! | Save the thing! THEN we complain! Together!
+giant: There is a REALLY big thing in your way! | You poked it! Bestie! Why did you poke it! | Go round! It's so slow! Just go round!
+thorn: Ow! It's sharp! You're literally sitting on it! | You grabbed it to win! Did we win? We did not! | Let go! Now you can be cross!
+message: Somebody's trying to tell you something! | You're already typing! Stop typing! | Listen to ALL of it! Then say one nice thing!
+rivermouth: This is the bit where you go! Ahhh! | You're still packing! It's been four days! | Just go! You can buy a toothbrush there!
+ride: You're halfway! Halfway is so good! | Um, who's doing all the pedalling? | Start! Pack less! Thank your driver!
+sore: Aw, something's sore! | You keep poking it! Hands! | Tell one lovely person! And then a plaster with stars on!
+torch: Somebody left a light on for you! I'm crying! | It doesn't reach the scary cupboard though! | Take it to the scary cupboard! I'll come!
+gift: You got a present! Did you even see it? | If they want one back it's basically shopping! | Give somebody something and then act mysterious!
+joy: You're happy! You're allowed! | You're waiting for the bad bit! There might not BE one! | Enjoy it! Right now! Tidy up later!
+hail: It's all coming down at once! Rude! | You shouted at it! It's weather, babe! | Get inside! Blanket! Ten minutes!
+need: You've got a bit less than you wanted! | Is it a need? Or did you see it online? | Make it out of stuff in the drawer! So cute!
+ice: Nothing's moving! That's fine! It's a vibe! | It looks super solid and it is SO not! | Wait! Or tiny penguin steps!
+harvest: The thing you planted is coming UP! | You can't hurry a turnip! I've tried! | Do today's bit! Then invite everyone!
+yew: You're so much tougher than you look! | You haven't moved in forever! Are you okay? | Bend a tiny bit! Bendy is strong!
+unknown: Nobody knows what this one means! Nobody! I love it! | Everybody online is SO sure though! | Say "I don't know!" It's so freeing!
+elk: Your ears are up! What was that! | It was the fridge! | Look first! THEN run! If it's not the fridge!
+sedge: It looks like grass! It is NOT grass! | It cuts people who grab it! Rude but fair! | Leave it there! It's got its own life!
+sun: Sunshine! You can see EVERYTHING! | So can everybody else! Check your teeth! | Do the hard bit while it's bright!
+promise: You promised! And it really counts! | It's going to cost you a bit! | Keep it! Or be brave and say you can't!
+star: One thing hasn't moved! That's your star! | You're looking at all the OTHER sparkly things! | Pick one! No swapsies!
+birch: A teeny tiny green thing! It's starting! | You keep digging it up to say hi! | Water it! Walk away! I know it's hard!
+horse: You two are such a good team! | Only one of you has looked at the map! | Talk! And then snacks for whoever's driving!
+person: It's people! It's always people! | They can't read your mind! They've tried! | Go and hang out! With faces!
+water: It's deeper than you told us! | You're swimming the wrong way on purpose! | Float! Like a starfish! Breathe!
+seed: It's a secret little seed! Shhh! | You've told everybody! There's a hashtag! | Finish it first! Then the big reveal!
+leaving: And off it goes! Byeee! | Its bags are still here though! | Leave while it's still fun! Always!
+home: Home's where they know ALL your stories! | With the door shut it's just a box! | Door open! Kettle on! Bring me a cushion!
+day: Good MORNING! | Okay so the mess was real! | New day! Start again! Cute socks!
+oak: You're so useful! In so many ways! | You stopped at the first one! | Try the weird one! It might float!
+ash: You're standing there like a beautiful tall tree! | Not everybody's having a go at you! | Stay put! Offer snacks!
+bow: You have a REALLY good one of those! | It's been in the wardrobe since forever! | Wear it! Use it! Today's the day!
+muddle: Is it a fish? Is it a beaver? It's HAPPY! | People want you to pick one! | Be both! Get two outfits!
+ending: It's finished! Aww! | You're still holding on a bit! | Put it down! Have a lie down! Then snacks!
+pair: These two are SO together: {pair}!
+gap: There's nobody {where}! Who did you want to see there? Tell me!

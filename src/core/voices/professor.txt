@@ -1,0 +1,38 @@
+wealth: An audit would find more than you reported. | Capital is mobile. So, in this case, were cattle. | Distribute a small grant. Attach no conditions.
+ox: You possess considerable force. | It has been applied, so far, to a door marked pull. | Direct it at the largest problem first.
+drizzle: Light precipitation. The literature agrees that you will live. | Your notes are outside. | Retrieve the notes. Then submit your complaint.
+giant: There is a large object in the road, and it is tenured. | You provoked it, in order to see. Now you have seen. | Go round. Its turning circle is poor.
+thorn: It is sharp. You are seated on the evidence. | You took hold of it to support an argument. | Release it. Publish your feelings afterwards.
+message: Somebody is attempting to inform you of something. | You have begun your reply. They are on the first slide. | Hear the whole paper. Then ask one short, kind question.
+rivermouth: The river ends here. The interesting part does not. | You are fully prepared, and preparing further. | Depart with the tide. It keeps better time than you do.
+ride: You are in the middle chapters. They are always like this. | The horse has done the research. You are first author. | Begin today, and credit the horse.
+sore: There is a sore point. You have given several talks on it. | Repeated handling is not treatment. | Show it to one sensible person, and close the file.
+torch: Somebody has left a lamp on for you. | It illuminates the hall, which was never the question. | Take it to the basement archive. You know why.
+gift: Something was given. I find no record of your noticing. | You are keeping accounts. That is a different department. | Give something away, and omit it from your report.
+joy: Conditions are favourable. You may put that in writing. | You are searching for the flaw. Kindly stop. | Enjoy it at once. Tidying can be assigned later.
+hail: A great deal is falling, and all of it at once. | You objected aloud. The weather does not take questions. | Go indoors. The episode is brief.
+need: Resources are limited. They generally are. | You have written need where the source has want. | Improvise from the drawer, and consult a colleague.
+ice: No movement observed. This is a valid result. | It is thinner than it appears. I speak from fieldwork. | Wait, or proceed by very small increments.
+harvest: Your early work is bearing fruit. Literally, perhaps. | Turnips do not respond to deadlines. | Do this term's task. Then give a supper, and invite the technicians.
+yew: Rough cover, sound binding. You will outlast us all. | You have occupied that chair since the last ice age. | Flex slightly. It is how the bow was invented.
+unknown: The meaning is unknown. I do so enjoy writing that. | Everybody has a theory. None has a footnote. | Say "I do not know" aloud. It is the beginning of everything.
+elk: You are alert. Something rustled. | In my experience it is usually the radiator. | Observe first. Flee on the strength of the data.
+sedge: It resembles grass. It has been misfiled. | It injures those who grasp it. I have the scar. | Leave it in its habitat, and admire it from the path.
+sun: Visibility is excellent. | It is excellent for your critics as well. | Attempt the difficult section while the light lasts.
+promise: You gave your word, and others have built upon it. | There is precedent for its costing a hand. | Honour it, or announce plainly that you cannot.
+star: One point is fixed. Kindly measure from there. | You are taking readings from the clouds. | Choose a reference, and do not revise it weekly.
+birch: A small green result. Most promising. | You uproot it daily to check on its roots. | Water it, and go to lunch.
+horse: A productive partnership. | Only one of you has consulted the map. | Agree the direction, and put both names on it.
+person: The subjects are people. So is the observer. | You assume they have read your mind. They have not read your email. | Go among them. Bring biscuits.
+water: You are rather deeper than you stated. | You are proceeding against the current, on principle. | Float briefly, and note the direction of flow.
+seed: It exists, at present, as a seed. | You have already described the flower at two conferences. | Complete it quietly. Then unveil.
+leaving: He was seen once, and went away over the sea. | His wagon is still in pursuit. I find that moving. | Conclude while there is still applause.
+home: Home is where your anecdotes are known by number. | A home with the door locked is, technically, storage. | Open the door, and put the kettle on.
+day: It is day. This has been confirmed from the window. | The disorder predates the daylight. | Turn to a clean page. Write the date at the top.
+oak: The oak feeds pigs and floats navies. Few of us do both. | You concluded your study at the acorn. | Test it in water.
+ash: You are upright, stubborn and well rooted. | Not every question is an attack. | Hold your position, and offer the questioner tea.
+bow: You own a very good one. | It is kept in a case, for an occasion. | This is the occasion. Take it out.
+muddle: Beaver or eel? The creature has never replied. | Others insist upon a category. | Be both. Let the index sort itself out.
+ending: It has concluded. That was the last page. | You are still looking for another chapter. | Close the book gently. Leave a margin before the next.
+pair: These two are best read as a single entry: {pair}.
+gap: I observe nothing {where}. What result had you hoped for?

@@ -1,0 +1,38 @@
+wealth: You have enough, and perhaps more than you think. | Money takes looking after, and people quarrel over it. | Share some of it.
+ox: You have a lot of strength. | It is hard to control, or has nowhere to go. | Use it on the hardest job.
+drizzle: There is a small nuisance. | It is spoiling something you left out. | Save what you can first.
+giant: There is a large obstacle, or a loud person. | Arguing with it makes it worse. | Go round it, or leave it alone.
+thorn: Something here hurts. | You are holding on to it. | Let go of it.
+message: There is something to be said, or heard. | Somebody is talking too soon, or not listening. | Listen first. Then say it once, kindly.
+rivermouth: You are at a place to set off from. | You are ready, and have not left. | Go when the time suits.
+ride: You are part way through a journey. | The work is harder than it looked, or somebody else is doing it. | Start, and look after what carries you.
+sore: Something hurts. | Worrying at it keeps it sore. | Tell somebody you trust, and then leave it alone.
+torch: You have some light to see by. | It does not reach everywhere. | Take it to the part you have been avoiding.
+gift: Something has been given. | Somebody is keeping count. | Give without expecting anything back.
+joy: Things are going well. | You are not letting yourself enjoy it. | Notice what is good, and enjoy it now.
+hail: A sudden, hard time. | You are fighting it, or taking it personally. | Wait for it to pass.
+need: You are short of something. | It may be a want, and not a need. | Use what you have, and ask for help.
+ice: Nothing is moving. | It is less solid than it looks. | Wait, or go very carefully.
+harvest: Earlier work is paying off. | It cannot be hurried, and others helped. | Do what is due now, and share the result.
+yew: You are strong, and you last. | You may be too fixed in your place. | Bend a little.
+unknown: Nobody knows what this rune means. | It is tempting to pretend to know. | Leave the question open.
+elk: You are alert to something. | You may be worrying too much. | Look carefully before you act.
+sedge: This is not as harmless as it looks. | It hurts whoever grabs it. | Leave it where it is.
+sun: You can see things clearly. | So can everybody else. | Do the important part now.
+promise: A promise matters here. | Keeping it has a cost. | Keep it, or say that you cannot.
+star: One thing here is steady. | You are watching the things that change. | Choose one guide, and keep to it.
+birch: Something small has begun. | You are checking it too often. | Look after it, and give it time.
+horse: You are working with somebody. | You have not agreed where you are going. | Agree on it, and thank them.
+person: This is about people. | You expect too much of each other. | Talk to them, and be kind.
+water: You are in deep, or unsure of your footing. | You are struggling against it. | Hold steady, and see which way it goes.
+seed: Something is growing out of sight. | You have talked about it too early. | Finish it before you show it.
+leaving: Something has gone, or is about to go. | Part of it is still trailing behind. | Leave while it is going well.
+home: This is about home and family. | Holding on to it can shut people out. | Let somebody in.
+day: It is a new day. | Yesterday's mess is still here. | Begin again, and use the time.
+oak: You are useful in more than one way. | You have stopped at the first of them. | Try something else.
+ash: You are standing firm. | Not everybody is against you. | Hold your place, and stay friendly.
+bow: You have something good. | You are not using it. | Use it.
+muddle: You are two things at once. | Other people want you to be one. | Be both, for now.
+ending: Something has ended. | You may be leaving it too early, or too late. | Put it down, and rest before the next thing.
+pair: Read these two together: {a} and {b}.
+gap: No stone landed face up {where}. Is there something you hoped to see?

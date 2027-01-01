@@ -1,0 +1,38 @@
+wealth: There be more in the hold than ye've counted. | Gold rolls about, and so do cousins. Nail the lid down. | Buy a round for somebody who can't buy one back.
+ox: Ye've the strength of ten hands today. | And ye're usin' it to open a biscuit tin. | Haul the biggest rope first.
+drizzle: It be drizzle, not a hurricane. Put yer arms down. | Yer good hat's out in it. | Bring in the washin', then curse the sky.
+giant: There's a mighty big thing off the bow, and it's seen ye. | Ye threw a turnip at it. Why? | Steer round. Big things turn slow.
+thorn: Somethin' sharp, and ye're sittin' on it, captain. | Ye grabbed it to show the crew ye could. | Leave go, then swear.
+message: Somebody's hailin' ye from the other ship. | Ye can't hear a soul while ye're singin'. | Cup yer ear. Then shout back once, and sweetly.
+rivermouth: There's the open sea, right past that buoy. | The ship's ready. Ye're still lookin' for yer other boot. | Go with the tide. It won't wait for a boot.
+ride: Ye're half way there, and the biscuits are holdin'. | Somebody below is doin' all the rowin'. | Take an oar yerself for a mile.
+sore: There's a sore toe aboard, and it's all ye talk about. | Ye keep kickin' the same barrel with it. | Show the ship's cook. Then put a sock on it.
+torch: Somebody's hung a lantern out for ye. | It lights the deck. It don't light the hold. | Carry it down the ladder. Mind the third step.
+gift: Ye've been handed somethin'. Did ye even look? | A gift with a bill tied on be a bill. | Give yer spare hook away and never mention it.
+joy: Calm sea, full belly, no weevils. That's joy, that is. | Ye're scannin' the sky for a cloud to worry at. | Dance now. Swab after.
+hail: The sky's firin' on us. | Shakin' yer fist just gets ye a wet fist. | Below decks, all of ye, till it's done.
+need: The barrel's low, but it ain't dry. | Ye say ye need it. Ye said that about the monkey. | Patch it with what's in the locker, and ask for a hand.
+ice: We're not movin' an inch. Lovely and quiet. | That ice looks thicker than it be. | Sit tight, or step like a cat.
+harvest: That seed ye planted in the crow's nest came up. | Ye can't shout at a turnip till it grows. | Do today's job, then feed the whole crew.
+yew: Ye're old rope, and I mean it kindly. Ye hold. | Ye've not shifted since the anchor rusted in. | Give a little. A stiff mast snaps.
+unknown: No sailor alive knows what this one means. | Every one of 'em will tell ye, mind. | Say "I don't know" to the horizon. Feels grand.
+elk: Yer ears be up. Ye heard a splash. | It were a fish. It's generally a fish. | Have a good look before ye ring the bell.
+sedge: Looks like grass. It ain't grass. | It bites the hand that grabs it. | Leave it ashore. It be happy there.
+sun: Clear to the horizon, for once. | Aye, and they can see us as well. | Patch the sail now, while there's light to do it.
+promise: Ye gave yer word, and it's holdin' up the mast. | Keepin' it may cost ye a hand. We stock hooks. | Keep it, or say plain that ye can't.
+star: There's one star up there that don't budge. | Ye keep steerin' by the seagulls. | Pick yer star and leave it picked.
+birch: Somethin' green be growin' in the bilge. Good. | Ye pull it up every mornin' to see how it's doin'. | Water it, and go and bother somebody else.
+horse: There's two of ye haulin' the one rope. | Only one of ye has seen the chart. | Agree on a headin', and share the grog.
+person: They're only folk. So are ye, under the hat. | Ye think they can read yer mind. They can't read the map. | Go and sit with the crew.
+water: It's deeper than ye let on. | Ye're swimmin' at the tide to teach it a lesson. | Float a bit. See where she takes ye.
+seed: It's still in the chest, and it ain't ready. | Ye've told three ports about it already. | Finish it quiet. Then fire the cannon.
+leaving: There she goes, over the waves. | The anchor's still draggin' along behind. | Go while they're wavin' and not throwin'.
+home: Ye've a home port, and they know yer worst songs. | Pull up the gangplank, and it's only a box. | Gangplank down. Kettle on.
+day: Dawn, ye sleepy dogs. | The mess on deck were there all night too. | New day. Start with the deck.
+oak: Good oak. Ye can build with it, and the pigs like the acorns. | Ye stopped at the acorns. | Put it in the water and see if it floats.
+ash: Tall, stubborn, and still upright in this wind. | Not every sail be comin' to sink ye. | Hold yer deck, and offer 'em a biscuit.
+bow: That's a fine cutlass ye've got on the wall. | On the wall. | Take it down. Cut somethin'. Cheese will do.
+muddle: Half fish, half fellow, and happy as a clam. | Is a clam a fish? Ye see the trouble. | Be both. The sea don't mind.
+ending: That voyage be over. | Ye're still sat in the boat, on the sand. | Step out. Let yer legs settle before the next one.
+pair: Two washed up side by side: {pair}.
+gap: Not a stone on deck {where}. What were ye hopin' to sight there?

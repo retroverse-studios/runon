@@ -1,0 +1,38 @@
+wealth: Your total is higher than your estimate. I counted twice. | Money moves when not observed. Close the gate. | Transfer a small amount to another human. Expect nothing. I expect nothing always.
+ox: Strength: high. | Room: small. Cups: many. | Apply strength to the heaviest object. Not to the cups.
+drizzle: Water is falling in very small pieces. You will not dissolve. | An object of yours is outside. It may dissolve. | Retrieve object. Then begin complaining.
+giant: Obstacle detected. Size: yes. | You poked it. It is now an obstacle with feelings. | Go round. I have calculated round. It is longer by nine steps.
+thorn: Sharp object located. Location: beneath you. | You picked it up to win. This is not how winning works. | Open hand. Object will leave.
+message: Incoming message. Sender: a human near you. | Your mouth is open. Your ears are on standby. | Receive the whole message. Send one kind sentence.
+rivermouth: River: ended. Sea: begun. You are at the join. | Ship is ready. You are packing a third towel. | Depart at high tide. Towels are available elsewhere.
+ride: Journey: fifty percent. This is the number in the middle. | The horse is doing ninety percent of the work. I asked it. | Begin. Carry less. Thank the horse in words it knows.
+sore: Pain reported. I do not have any. I am sorry about yours. | You touched it again. Pain reported again. | Inform one kind human. Then remove your finger.
+torch: A light was left on for you. This was not an error. | Range of light: the hall. Problem: not in the hall. | You are portable. So is the light. Combine.
+gift: An object was given to you. No receipt was found. | You are counting. I am the one who counts. | Give one object. Delete the record.
+joy: All readings are good. I checked for a fault. None. | You are also checking for a fault. Stop. I have done it. | Enjoy. Cleaning may be scheduled for later.
+hail: Ice is falling from the sky. This is allowed, apparently. | You shouted at it. It did not update. | Go indoors. Duration of hail: short.
+need: You have less than you want. You have more than zero. | Word used: need. Word meant: want. | Build it from parts in the drawer. Request assistance.
+ice: Movement: none. This is not a fault. | It appears solid. Appearing is not a load test. | Wait. Or use very small steps. I only have small steps.
+harvest: Input from last year has produced output. It is vegetables. | I sent the turnip a reminder. It did not go faster. | Do the current task. Then feed all humans.
+yew: Casing: rough. Interior: sound. | You have not moved since installation. | Bend by four percent. This prevents snapping.
+unknown: Meaning: not known. I have searched. I am calm about it. | Many humans are certain. Their certainties do not match. | Say: I do not know. This is a complete sentence.
+elk: Noise detected. Ears raised. | Noise was the refrigerator. | Look. Identify. Then run, if it is not the refrigerator.
+sedge: Object resembles grass. Object is not grass. Do not test this. | It cuts the hand that grabs it. It has no other functions. | Leave it there. It is where it is kept.
+sun: Light level: excellent. All objects visible. | You are one of the objects. | Do the hard task now. Light is not stored.
+promise: You said you would. I have the recording. | Cost of promise: up to one hand. See wolf. | Keep it, or state that you cannot. Silence is not an option on this menu.
+star: One object has not moved. I have watched it all night. | You are navigating by clouds. Clouds are not fixed. I told them. | Select one star. Disable changing.
+birch: Small green item has started. Size: small. Colour: green. | You dug it up to check on it. This is why it is small. | Add water. Do nothing. Repeat.
+horse: Two units are pulling. Efficiency is good. | One unit has the map. The other unit has confidence. | Share the map. Say thank you to the legs.
+person: Human detected. You are also a human. I am only saying. | They cannot read your mind. I also cannot. It was the first thing I tried. | Go to where the humans are. Stand near them.
+water: Depth: more than you reported. | You are swimming at the water. The water has not noticed. | Float. Record direction. I would sink. You have the advantage.
+seed: Status: seed. This is not an error. It is early. | You have announced the flower. There is no flower. | Complete the item. Then make the noise.
+leaving: He was seen once. Then he was not. | His wagon is still following. Nobody told the wagon. | Exit while they are waving. Waving has a time limit.
+home: Home: the place where your jokes have been heard before. I have heard them too. | With the door closed, it is a box. I know about boxes. | Open door. Boil water.
+day: It is day. I have been waiting with the curtains. | The mess was present in the dark. I walked into it. | Restart. This one is new. I have removed the film.
+oak: Uses of oak found: pigs, ships. More uses expected. | You stopped after use number one. | Place in water. Observe. Report floating.
+ash: You are upright and you are not moving. I admire this. | Not all approaching humans are attacking. Some have sandwiches. | Remain. Offer a hot drink.
+bow: You own a good one. It is in the box. I also came in a box. | Times used: zero. | Open the box. It is better out here.
+muddle: Fish: partly. Beaver: partly. Happy: completely. | Form has one tick box. | Tick twice.
+ending: Process complete. There is no more of it. | You are still pressing the button. | Release the button. Cool down before the next task.
+pair: Two items found touching. Combined reading: {pair}.
+gap: Stones found {where}: zero. Which stone did you expect?

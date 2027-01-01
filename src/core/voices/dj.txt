@@ -1,0 +1,38 @@
+wealth: You've got more records than you think, my friend. | They go walking, though. Lend one out, and it's gone. | Play one for somebody who never calls in.
+ox: There's a big sound in you tonight. | It's a small room, and the windows are humming. | Point it at the heavy lifting first.
+drizzle: A little drizzle on the roof. Nice rhythm, really. | You left something out in it. | Bring it in. Then we'll all sigh together.
+giant: There's something huge on this frequency. | You turned it up to annoy it. It worked. | Slide along the dial. There's room for both.
+thorn: That's a sharp note, and you're sitting right on it. | You held it to show you could. | Let it go. Breathe. Now swear, off air.
+message: There's a caller on the line, and they've been waiting. | You're talking over the intro. | Let them finish. Then say one warm thing, and mean it.
+rivermouth: Here's where the river turns into the whole night sky. Well, sea. | Your bag's by the door. You're on your fourth goodbye song. | Slip out with the tide.
+ride: Mile marker fifty. Nothing but road and radio. | Somebody else is at the wheel, and they're yawning. | Take a turn driving. Keep it low and slow.
+sore: There's a scratch on this one. It skips in the same place. | You keep playing that bit. | Tell a friend about it. Then play the other side.
+torch: Somebody's left a lamp on. Feels good, doesn't it? | It only reaches as far as the sofa. | Carry it down the hall, to that quiet room.
+gift: This one was sent in for you. Did you catch it? | Don't keep count of the songs, baby. | Dedicate one to a stranger. Don't leave your name.
+joy: Everything's in tune. I didn't touch a thing. | You're listening for the crackle. | Lie back. Let it play. We'll tidy up at dawn.
+hail: It's drumming on the roof, all of it, all at once. | You can't turn the sky down. I've looked for the knob. | Get under a blanket. It's a short track.
+need: Running on one speaker tonight. One's enough. | You want the big system. You need a song. | See what's in the drawer, and ring a friend.
+ice: Dead air. Let it be. It's kind of beautiful. | That floor's thinner than it looks. | Wait for the beat. Or slide, real slow.
+harvest: Remember that little tune you planted? It's everywhere now. | You can't play a turnip at double speed. | Spin tonight's record. Then everybody back to yours.
+yew: Old wood, warm sound. That's you. | You've been on this station a thousand years. | Sway a little. The ones that sway don't snap.
+unknown: Nobody knows what this one's called. No label, no name. | Everybody who calls in is sure. | Say "I don't know", soft, into the dark. Nice, huh?
+elk: Your ears are up. You heard something under the music. | It was the fridge, night owl. | Listen again before you bolt.
+sedge: Sounds like easy listening. It isn't. | It cuts whoever grabs it. | Leave it on the shelf. Let it hum.
+sun: Sun's coming up, and you can see right across town. | And town can see you, in your dressing gown. | Do the hard part in the good light.
+promise: You gave your word, and it's still on the air. | It costs to keep it. The best ones do. | Keep it, or ring up and say you can't.
+star: One light up there that never wanders. | You keep following the planes. | Pick it. Hum along. Don't change the station.
+birch: Something green, just coming through. Shhh. | You keep lifting the needle to check. | Water it. Then listen to something else.
+horse: Two voices, one song. It's working. | Only one of you knows how it ends. | Talk it through. Then thank whoever's got the low notes.
+person: It's just people out there tonight. People and their kitchens. | They can't hear what you don't say. | Go and sit with somebody. Any old song will do.
+water: You're out past the harbour lights, friend. | You're swimming against the song. | Lie back. Ears under. Hear which way it's going.
+seed: It's a demo. Just you and a tape machine. | You've already told them about the album. | Finish it in the dark. Then play it loud.
+leaving: Gone, out over the water, still waving. | There's a wagon back there, trying to keep up. | Fade out while they're still dancing.
+home: Home's the place that knows your B sides. | Shut the door, and it's only a box with a radio in it. | Leave it open. Put the kettle on. I'll play something.
+day: And here comes the light, all over the dishes. | They were there all night, baby. | New day. Side one, track one.
+oak: Good wood, this. Makes a boat. Makes a guitar. | You only ever made a shelf. | Push off from the bank and see.
+ash: Tall and still, and not going anywhere. I like that. | Not everybody who calls in is calling to complain. | Hold your note. Offer them a cup of something.
+bow: You've got a beautiful one, still in its sleeve. | You're saving it for a special night. | Look outside. It's tonight. Put it on.
+muddle: Part fish, part something, all happy. Floating by. | They want to know which bin to file it in. | File it in both. Goodnight, labels.
+ending: That was the last one. Hear it? Just the hiss now. | You've still got your headphones on. | Lift the needle. Sit in the quiet a while.
+pair: These two are in the same key: {pair}.
+gap: It's quiet {where}. Who were you hoping would call?

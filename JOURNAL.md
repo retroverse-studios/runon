@@ -30,3 +30,8 @@
 - **Pins.** Most of the places are close together, so a program pushes the pins apart and draws a thread from each to its place.
 - **On paper** there is the blanket, the reading, your question and your note, and what each rune was called. A full bag first came out on two sheets. Two columns fixed it.
 - **A slow line.** While this was going up the connection was very slow, and the page was a dark screen until all of it had come. Its name and a line about it are there at once now, and the map is only sent to somebody who opens it. The test had been tapping at the empty page, so it waits as well.
+
+**Twelve voices, 2027-01-01.** Michael remembered that NUMERON and ASTRON let you choose who tells it, and asked for the same in every big version. RUNON has the same ten, its own voice, and a straight one.
+
+- **By meaning, and not by rune.** The 69 runes stand for 36 things between them, and no two in a bag stand for the same one. So each voice has three lines for each thing, and two more for the pair and the gap.
+- **What stays.** The stones, their places, and the words for two that lie together, which each voice puts in a sentence of its own. The straight voice gives only what the two runes mean.

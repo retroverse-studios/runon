@@ -1,0 +1,38 @@
+wealth: You had more than you were letting on. I'd counted it. | Money walks out at night. So do cousins. | Slip some to a guy who can't slip it back.
+ox: There was a lot of muscle in the room. It was yours. | It was a small room. It had a lot of glass in it. | Put your shoulder to the heavy door first.
+drizzle: It was drizzling. In this town that's sunshine. | You'd left something out in it. | Bring it in. Then lean on the lamp post and sigh.
+giant: Something big stood in the alley. It didn't move for anybody. | You gave it lip. It remembered. | Take the next alley.
+thorn: It was sharp. You were sitting on it. You didn't say a word. | You'd picked it up to prove you could. | Put it down. Then tell me where it hurts.
+message: Somebody had something to tell you. They kept looking at the door. | You talked right through it. | Shut up and listen. Then say one true thing.
+rivermouth: The river ran out. After that it was all sea. | Your ship was in. You were still folding shirts. | Go when the tide goes. Don't look back at the pier.
+ride: You were halfway there, and the radio was broken. | You had the window seat. Somebody else was driving. | Start the engine. Buy the driver a coffee.
+sore: There was an old wound. You always sat with that side to the wall. | You kept pressing it, to see if it still hurt. It did. | Tell one person you trust. Then button your coat.
+torch: Somebody had left a light on. Nobody does that in this town. | It lit the hall. What you wanted was in the cellar. | Take it down the stairs. I'll wait here.
+gift: There was a package. It had your name on it. You walked right past. | A present with a bill in it is just a bill with a ribbon. | Leave something on a doorstep. Don't ring.
+joy: It was a good night. I kept checking it for a catch. | So did you. That's the catch. | Order the pie. Work's not going anywhere.
+hail: It came down all at once, like somebody had paid for it. | You yelled at the sky. The sky had heard worse. | Get in a doorway. It never lasts.
+need: You were down to your last match. You had a whole match. | You said you needed it. I'd heard that before. | Look in the bottom drawer. Then make a call.
+ice: Nothing moved. Not even the clock. | It looked solid. So did my last partner. | Wait. Or walk like somebody's asleep downstairs.
+harvest: It took a year, and then it paid off. | You can't lean on a turnip. It won't talk. | Do today's job. Then buy dinner for the whole crew.
+yew: You were tougher than you looked, and you looked tough. | You hadn't moved off that stool in years. | Bend a little. The ones that don't get broken.
+unknown: Nobody knew what it meant. I asked everybody. | Everybody had an answer. That's how I knew. | Say it. "I don't know." Feels like taking your shoes off.
+elk: You heard something. You were right to. | It was the pipes. It's mostly the pipes. | Look before you run. Running makes you look guilty.
+sedge: It looked like grass. In this business, nothing's grass. | It cut everybody who grabbed it. They all grabbed it. | Leave it in the marsh. It's got no quarrel with you.
+sun: The sun came up, and I could see the whole street. | The whole street could see me. | Do the hard part before the shadows come back.
+promise: You gave your word. In this town that's worth something. | It was going to cost you. The good ones do. | Keep it. Or look them in the eye and say you can't.
+star: Everything in that town had moved except one thing. | You kept following taillights. | Pick the one that stays put. Walk toward it.
+birch: Something green came up through a crack in the pavement. | You couldn't leave it alone. You never could. | Give it some water and get off the sidewalk.
+horse: There were two of you on the job. It was going well. | One of you had the map. Guess who wasn't saying. | Put it on the table. Split the sandwich.
+person: They were only people. That was the whole case. | You figured they knew. They figured you did. | Go in and sit down. Take your hat off.
+water: You were in deeper than you'd told me. | You were swimming against it. Nobody had asked you to. | Roll over and float. See who's on the bank.
+seed: It was still underground. That's where I'd keep it. | You'd told half the bar. | Finish it with the blinds down. Then pull the cord.
+leaving: They saw him once. Then just the waves. | His luggage was still chasing him down the pier. | Walk out while somebody still wants you to stay.
+home: Home's where they know your lines before you say them. | Lock the door, and it's just another room. | Leave it on the latch. Put some coffee on.
+day: Morning came. It does that. | The mess had been there all night. Now it had light on it. | New page in the notebook. Write the date.
+oak: Solid oak. You could build a ship or hide behind it. | You'd only ever used it to lean on. | Push it in the river. See what happens.
+ash: You stood there like a tree. People walked round you. | Not everybody in a dark coat is after you. | Stand your ground. Offer a cigarette made of chocolate.
+bow: You had a good one. It was in a drawer, wrapped in a shirt. | You were saving it for a day that mattered. | It's Tuesday. Tuesday matters. Get it out.
+muddle: Some said fish. Some said beaver. It had an alibi for both. | Everybody wanted a straight answer. | Keep both names. Plenty do.
+ending: It was over. The band had packed up. | You were still sitting there with your coat on. | Put it down. Walk home slow. Don't start another tonight.
+pair: I found two of them together, telling one story: {pair}.
+gap: There was nobody {where}. Who were you waiting for?

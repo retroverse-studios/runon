@@ -20,6 +20,7 @@ The cartridge draws three stones from a bag. This tips the whole bag out. The st
 5. **Real ones.** A map of things people wrote with these letters: a comb, a walrus skull, a stick that says *go home*. Each with where it was found and where you can see it.
 6. **Saved readings,** with the question and a note, kept in the browser and nowhere else. No account and no server.
 7. **A reading to print.** The beginner's book is on the cartridge's page, and the front page links to it.
+8. **Who tells it.** **Built,** 2027-01-01: the ten voices of NUMERON and ASTRON, and a straight one with no jokes, beside the cartridge's own. The cartridge has a line for each of the 69 runes. The others have one for each of the 36 things that runes stand for, because a gift is a gift in any row.
 
 ## Care
 

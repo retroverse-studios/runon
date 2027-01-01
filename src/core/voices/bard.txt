@@ -1,0 +1,38 @@
+wealth: Thou hast more coin than thou didst think to count. | Gold walks. So do the cousins who have heard of it. | Spend some on one who hath a hole in's shoe.
+ox: There's that in thee could carry off the stage. | It doth not suit the scene with all the teacups. | Lift first the thing that no one else will lift.
+drizzle: 'Tis drizzle, friend. 'Tis not the end of days. | Thy costume hangs without, and it is velvet. | Fetch in the velvet. After that, lament.
+giant: A giant stands upstage, and will not move. | Thou pok'dst him with a spear to see him dance. | Walk round. He turneth slower than the plot.
+thorn: There is a thorn. Thou sitt'st upon it now. | Thou seized'st it to win an argument. | Unhand it. Then cry out. In that order.
+message: Someone would speak a word into thine ear. | Thou movest thy lips along with all their lines. | Be still and hear. Then answer once, and kindly.
+rivermouth: Here ends the river. There begins the sea. | The ship is trimm'd. Thou packest yet more hats. | Go with the tide. The tide reads no one's script.
+ride: Thou art in act the third. There is some way. | The horse hath had no lines, and all the work. | Set forth, and give the horse a speech, or hay.
+sore: Something doth smart, and thou dost tell us of it. | Thou prodd'st it nightly, for the second house. | Show it one friend. Then let the curtain fall.
+torch: A candle hath been left alight for thee. | It lights the hall, and not the cellar stair. | Then take it to the stair. Thou know'st the one.
+gift: A gift was given. Did thine eye not catch it? | A gift that wants a gift is but a loan. | Give, and forget, as actors do their moves.
+joy: 'Tis well! The house is warm, the soup is hot. | Thou waitest for a villain to come on. | Be merry first, and sweep the stage at ten.
+hail: The heavens throw their gravel at the thatch. | Shake not thy fist. Thou'lt only get it wet. | Go in. No storm hath ever run five acts.
+need: We have but half a crown, and half a cloak. | Thou callest it a need. It is a hat. | Make do with what the costume box contains.
+ice: Now nothing moves. A very noble pause. | That pond is thinner than it doth declare. | Wait for thy cue, or enter in small steps.
+harvest: What thou didst sow is standing in the field. | No speech did ever make a turnip swell. | Do this week's work, and ask them all to sup.
+yew: Gnarl'd without, and sound within. 'Tis thou. | Thou hast not chang'd thy mark since Michaelmas. | Bend somewhat. That's the secret of the bow.
+unknown: Here is a rune whose meaning no one knows. | Yet every scholar hath his speech prepar'd. | Say thou, "I know not." Mark how still it grows.
+elk: Thine ears are up. Something did snap a twig. | Brave antlers, and a very narrow door. | Stand. Look. 'Tis like to be the prompter's cough.
+sedge: It looks like grass. Good sir, it is not grass. | It cuts the hand of every fool that grabs. | Leave it its marsh. It wants no other part.
+sun: The sun is up, and all the stage is plain. | So is the gravy on thy doublet, friend. | Play now the hardest scene, while there is light.
+promise: Thou gav'st thy word. The play doth hang upon't. | To keep it may well cost thee something dear. | Keep it, or say, before them, thou canst not.
+star: One star there is that never left its place. | Thou steerest by the clouds, which have no lines. | Choose thou one star, and do not choose again.
+birch: A little leaf hath started, very green. | Thou digg'st it up at each and every dawn. | Give it some water, and give it some peace.
+horse: Two draw the cart, and draw it well enough. | But one of two hath look'd upon the map. | Confer, set on, and share the apple after.
+person: They are but players. So, in truth, art thou. | Thou think'st they know thy thoughts. They know their own. | Go where the folk are, and bring something hot.
+water: The water's deeper than thy tale of it. | Thou swimm'st against it for the gallery. | Lie back and float. See where the stream would go.
+seed: 'Tis in the seed, and dreams of being tall. | Thou hast already told them of the rose. | Rehearse it privately. Then ring the bell.
+leaving: He came, was seen, and went across the wave. | His wagon follows still, and hath lost a wheel. | Go off while yet they clap. 'Tis always best.
+home: Home is the house that knows thine oldest jest. | And with the door made fast, 'tis but a box. | Unbar the door, and set the pot to boil.
+day: Lo, where the morn comes yawning o'er the hill. | The mess was there all night. 'Tis only lit. | Begin again. The page is new, and blank.
+oak: An oak! It feeds the pigs, and sails to Spain. | Thou hast not thought beyond the acorn yet. | Go launch thyself, and see if thou dost float.
+ash: Tall, stubborn, and not yielding by an inch. | Not all who knock are come to cut thee down. | Hold fast thy ground, and ask them in to ale.
+bow: Thou own'st a thing most excellent and fair. | It hangeth on a nail, and looketh well. | Then take it down. This is the day. Use it.
+muddle: Part fish, part beast, and happy in the stream. | The learned fret to know which one it is. | Play both the parts. Thou hast the hats for it.
+ending: So ends the tale. The candle-snuffers come. | Thou tak'st thy bow, and yet thou dost not go. | Lay down the crown, and rest before the next.
+pair: Two lie together, and they speak as one: {pair}.
+gap: The stage stands empty {where}. Whom hadst thou hoped to see come on?

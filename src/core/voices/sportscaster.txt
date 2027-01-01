@@ -1,0 +1,38 @@
+wealth: More in the bank than the scoreboard shows! | It's getting away down the wing! SHUT THE GATE! | Pass some to a player who can't pass it back!
+ox: WHAT power! Where did that come from? | Straight through the advertising boards! | Hit the big one first! The BIG one!
+drizzle: A spot of drizzle, and the covers are NOT on! | Somebody's left the kit out! | Save the kit! Then shout at the sky!
+giant: Oh, he's ENORMOUS! Who let him on? | You've kicked him in the shin! WHY? | Round the outside! He turns like a bus!
+thorn: That's a sharp one, and you've SAT on it! | You grabbed it to please the crowd! | Let go! LET GO! Now you can roll about!
+message: There's a shout from the bench! | You can't hear it! You're doing the commentary! That's MY job! | Listen to the coach! Then one clear call!
+rivermouth: The tunnel's open! The pitch is RIGHT THERE! | You're still doing up your laces! | Go now! The tide's with you! GO!
+ride: Half way round, and looking comfortable! | The horse is doing it all! Look at the HORSE! | Off and walk a bit! Give the horse a sugar lump!
+sore: A knock there! A bit sore! | Don't touch it! They're TOUCHING it! | Let the physio have a look! Then play on!
+torch: Somebody's left the floodlights on for you! | It's dark in that far corner! | Take the ball to the corner! Go and SEE!
+gift: A gift! An absolute GIFT! Did you even notice? | You're keeping score! That's my job as well! | Give it away! I never say that! GIVE IT AWAY!
+joy: They're SMILING! It's all going right! | You're looking at the clock! Stop it! | Celebrate! Now! Somebody else will rake the sand!
+hail: It's raining golf balls! Actual golf balls! | You're arguing with the weather! It won't change its mind! | Everybody off! It'll pass in ten!
+need: Down to ten players! It's been done! | You say you need a new bat! Do you? DO you? | Use the spare kit, and wave to the bench for help!
+ice: Nobody's moved! It's the tensest thing I've ever seen! | That ice is THIN! I can hear it from here! | Hold! Or tiny steps! TINY!
+harvest: All that training is PAYING OFF! | You can't rush a turnip! It sets its own pace! | One match at a time! Then supper for the whole squad!
+yew: A veteran! Still going! Still SOLID! | Hasn't left that spot since the first whistle! | Bend the knees! It's all in the knees!
+unknown: I don't know what that means! NOBODY knows! | The pundits all know! The pundits are GUESSING! | Say it with me! "I DON'T KNOW!" What a feeling!
+elk: The ears are up! They've heard something! | It was a crisp packet! | Look left, look right, THEN run!
+sedge: It looks like turf! It is NOT turf! | Ohh, that'll sting! They all grab it! | Leave it! Play round it!
+sun: Glorious sunshine! You can see the whole field! | So can the other side! | Take the hard shot now, while the light's good!
+promise: You gave your word! The whole crowd heard it! | This could cost you a hand! It's happened BEFORE! | Keep it! Or go and tell the captain you can't!
+star: One player hasn't moved all match! Magnificent! | You're chasing every ball! | Pick your mark and STAY on it!
+birch: A youngster's come on! Tiny! Very green! | You've taken them off again! Leave them ON! | Water, and time! That's all they need!
+horse: What a partnership! | Only one of them has seen the course! | Have a word! Then a pat on the neck!
+person: They're only human, folks! | You thought they knew the play! They didn't KNOW the play! | Get in the huddle!
+water: That's the DEEP end! They said it was the shallow end! | Swimming against the current! That's not even the race! | On your back! Float! Look for the flags!
+seed: There's a secret move! They've been practising! | You told the PAPERS! | Get it right behind closed doors! Then SHOW us!
+leaving: There they go! Over the waves! What an exit! | The team bus is running after them! | Retire at the top! While they're still on their feet!
+home: A home crowd! They know all your songs! | The gates are shut! You can't have a crowd with the gates shut! | Open the gates! Get the kettle on!
+day: And it's a new day's play! | Last night's litter is still on the pitch! | Back to nil nil! Off we GO!
+oak: What an all-rounder! | You only ever play them in one position! | Try them in the water! Do they float? THEY FLOAT!
+ash: Solid as a goalpost! Nothing's getting past! | That wasn't a tackle! They were saying hello! | Hold the line! Shake hands!
+bow: You've got the best kit in the league! | It's still in its WRAPPER! | Get it on! This IS the final!
+muddle: Is it a swimmer? Is it a runner? It's BOTH! | The judges want it in one category! | Enter both! Why not! ENTER BOTH!
+ending: That's it! It's all over! | You're still on the pitch! They're turning the lights off! | Boots off! Rest day! The next one can wait!
+pair: These two are running neck and neck: {pair}!
+gap: Nobody's marking {where}! Who did you want on the ball there?

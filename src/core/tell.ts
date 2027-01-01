@@ -1,7 +1,8 @@
-/** What a reading says. The words are the cartridge's, and words/pairs.txt has the ones for two stones together. */
+/** What a reading says. The house voice has the cartridge's words, and words/pairs.txt has the ones for two stones together. The other voices are in voices/. */
 import { TALL, WIDE, type Cast, type Stone } from './cast';
 import type { Reading } from './link';
 import { BAGS, bagOf, rune } from './runes';
+import { voice, type Voice, type Words } from './voices';
 
 export interface Part { name: string; at: number[]; says: string; why: string }
 /** `seen` are the face-down ones that are on the blanket, and can be turned over. */
@@ -30,16 +31,17 @@ export function gap(up: Stone[]): { x: number; y: number; where: string } {
   return { ...best, where: v && h ? `at the ${v} ${h}` : v ? `at the ${v}` : h ? `on the ${h}` : 'right in the middle' };
 }
 
-const three = (ns: number[], why: string[]): Part[] => ns.map((n, i) => ({ name: PLACES[i]!, at: [n], says: rune(n).says[i]!, why: why[i]! }));
+const three = (w: Words, ns: number[], why: string[]): Part[] => ns.map((n, i) => ({ name: PLACES[i]!, at: [n], says: w.says(n, i), why: why[i]! }));
 
-export function tell(r: Reading): Told {
-  if ('hand' in r) return { bag: bagOf(r.hand[0]!), parts: three(r.hand, ['The first stone out.', 'The second stone.', 'The third stone.']), up: 3, down: [], seen: 0 };
-  const up = upward(r.cast), parts = three(up.slice(0, 3).map((s) => s.n), ['The nearest to the middle, and the middle is you.', 'The next nearest.', 'And the third.']);
+export function tell(r: Reading, who: Voice = 'house'): Told {
+  const w = voice(who);
+  if ('hand' in r) return { bag: bagOf(r.hand[0]!), parts: three(w, r.hand, ['The first stone out.', 'The second stone.', 'The third stone.']), up: 3, down: [], seen: 0 };
+  const up = upward(r.cast), parts = three(w, up.slice(0, 3).map((s) => s.n), ['The nearest to the middle, and the middle is you.', 'The next nearest.', 'And the third.']);
   if (up.length > 3) {
     const [a, b] = together(up)!, last = up[up.length - 1]!;
-    parts.push({ name: 'Two together', at: [a.n, b.n], says: `${rune(a.n).thing} ${rune(b.n).sort}.`, why: `${rune(a.n).name} and ${rune(b.n).name} lie closest to each other, so read them as one.` });
-    parts.push({ name: 'Only passing', at: [last.n], says: rune(last.n).says[0]!, why: 'The furthest away. It has not much to do with you, so let it go by.' });
-    parts.push({ name: 'The gap', at: [], says: `Nothing landed face up ${gap(up).where}. What had you hoped to see there?`, why: 'The biggest empty place on the blanket.' });
+    parts.push({ name: 'Two together', at: [a.n, b.n], says: w.pair(a.n, b.n), why: `${rune(a.n).name} and ${rune(b.n).name} lie closest to each other, so read them as one.` });
+    parts.push({ name: 'Only passing', at: [last.n], says: w.says(last.n, 0), why: 'The furthest away. It has not much to do with you, so let it go by.' });
+    parts.push({ name: 'The gap', at: [], says: w.gap(gap(up).where), why: 'The biggest empty place on the blanket.' });
   }
   return { bag: r.cast.bag, parts, up: up.length, down: r.cast.stones.filter((s) => !s.up).map((s) => s.n), seen: r.cast.stones.filter((s) => !s.up && !s.off).length };
 }

@@ -34,6 +34,13 @@ async function visit(name, w, h, few) {
   ok(await ev('/ of (24|16|29): /.test(document.querySelector(".look .about h3")?.textContent)'), `${name}: tapping a stone tells its name and place`);
   const link = await ev('location.href'), said = await ev('document.querySelector(".parts").innerText'); await send('Page.navigate', { url: 'about:blank' }); await send('Page.navigate', { url: link }); await nap(1200);
   ok(await ev('document.querySelector(".parts").innerText') === said, `${name}: the link brings the same reading back`); 
+  // who tells it
+  const tell = async (v) => { await ev(`(()=>{const s=document.querySelector(".voice select");Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,"value").set.call(s,${JSON.stringify(v)});s.dispatchEvent(new Event("change",{bubbles:true}))})()`); await nap(60); };
+  const who = await ev('[...document.querySelectorAll(".voice option")].map(o=>o.value)'), names = '[...document.querySelectorAll(".parts .name")].map(e=>e.innerText).join()', were = await ev(names), heard = new Set(); let steady = true, wide = '', long = ['', 0];
+  for (const v of who) { await tell(v); heard.add(await ev('document.querySelector(".parts").innerText')); steady &&= await ev(names) === were; if (await ev('document.documentElement.scrollWidth') > w) wide += v + ' '; const high = await ev('document.querySelector(".parts").offsetHeight'); if (high > long[1]) long = [v, high]; }
+  ok(who.length === 12 && heard.size === 12 && steady && !wide, `${name}: twelve voices tell the same stones in words of their own ${wide}`);
+  await ev('document.querySelector(".keep textarea").focus({preventScroll:true})'); await send('Input.insertText', { text: 'It made me think about the van, and about ringing my sister. I rang her. She laughed, and said that the van was never the point, and we talked for an hour.' }); await nap(500);
+  await tell(long[0]); await shot('11' + long[0], true); await paper('told at most length, by ' + long[0]); await send('Page.reload'); await nap(1200); ok(await ev('document.querySelector(".voice select").value') === long[0], `${name}: the voice is remembered`); await tell('straight'); await shot('12straight', true); await tell('house');
   // the other pages
   const goTo = async (h) => { await ev(`location.hash=${JSON.stringify(h)}`); await nap(700); };
   await goTo('#runes'); await fits('the page of runes'); ok(await ev('document.querySelectorAll(".row li b").length') === 69, `${name}: all 69 runes are there`); await shot('6runes', true);
