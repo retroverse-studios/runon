@@ -99,7 +99,7 @@ export function App() {
         ) : <Front question={question} ask={ask} begin={setWay} shelf={<Shelf list={list} onList={setList} onOpen={(r) => { history.pushState({ id: r.id, asked: r.asked, note: r.note } satisfies Draft, '', '#' + r.code); lay(unlink(r.code)!, r.code, r); }} />} />}
       </main>
       <footer>
-        <p>It is for fun. The throw is fair, and there is no scientific evidence that stones in a bag tell anybody anything. Nothing here predicts anything.</p>
+        <p>It is for fun. The throw is fair, and there is no scientific evidence that stones in a bag tell anybody anything. Nothing here predicts anything. Mistakes may remain. If you find one, please <a href="https://github.com/retroverse-studios/runon/issues">tell us</a>.</p>
         <p>RUNON is made by <a href="https://retroverse.studio/">RetroVerse Studios</a> with the help of generative AI models, the paintings included. <a href={CODE + '/blob/main/AI-USE.md'}>How AI was used</a>. It is free, and <a href={CODE}>the code is open</a>. It is one of <a href="https://fortune.retroverse.studio/">the Fortune Machines</a>.</p>
       </footer>
     </>
